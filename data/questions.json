@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "Kut anlayışı",
+    "correct_answer": "Hükümdarlığın ilahi meşruiyetle açıklanması",
+    "wrong_answers": [
+      "Kararlarda danışma kültürünün sürdürülmesi",
+      "Yazısız hukukla toplumsal düzenin korunması",
+      "Toplumun savaş koşullarına sürekli hazırlıklı olması"
+    ],
+    "short_explanation": "Kut anlayışı ifadesi TYT yorumlarında genellikle hükümdarlığın ilahi meşruiyetle açıklanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "ilk",
+      "kut",
+      "anlayisi",
+      "hukumdarligin",
+      "ilahi"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "İkili teşkilat",
+    "correct_answer": "Geniş coğrafyada yönetim kolaylığı sağlanması",
+    "wrong_answers": [
+      "Yazısız hukukla toplumsal düzenin korunması",
+      "Kalıcı mimari eser sayısının sınırlı kalması",
+      "Merkezî birliğin dönem dönem zayıflaması"
+    ],
+    "short_explanation": "İkili teşkilat ifadesi TYT yorumlarında genellikle geniş coğrafyada yönetim kolaylığı sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "ilk",
+      "ikili",
+      "teskilat",
+      "genis",
+      "cografyada"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "Kurultay geleneği",
+    "correct_answer": "Kararlarda danışma kültürünün sürdürülmesi",
+    "wrong_answers": [
+      "Yazısız hukukla toplumsal düzenin korunması",
+      "Merkezî birliğin dönem dönem zayıflaması",
+      "Toplumun savaş koşullarına sürekli hazırlıklı olması"
+    ],
+    "short_explanation": "Kurultay geleneği ifadesi TYT yorumlarında genellikle kararlarda danışma kültürünün sürdürülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "ilk",
+      "kurultay",
+      "gelenegi",
+      "kararlarda",
+      "danisma"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "Boylar federasyonu yapısı",
+    "correct_answer": "Merkezî birliğin dönem dönem zayıflaması",
+    "wrong_answers": [
+      "Kararlarda danışma kültürünün sürdürülmesi",
+      "Ticaret gelirlerini artırma isteği",
+      "Hükümdarlığın ilahi meşruiyetle açıklanması"
+    ],
+    "short_explanation": "Boylar federasyonu yapısı ifadesi TYT yorumlarında genellikle merkezî birliğin dönem dönem zayıflaması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "ilk",
+      "boylar",
+      "federasyonu",
+      "yapisi",
+      "merkez"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "Töre kuralları",
+    "correct_answer": "Yazısız hukukla toplumsal düzenin korunması",
+    "wrong_answers": [
+      "Kalıcı mimari eser sayısının sınırlı kalması",
+      "Merkezî birliğin dönem dönem zayıflaması",
+      "Ticaret gelirlerini artırma isteği"
+    ],
+    "short_explanation": "Töre kuralları ifadesi TYT yorumlarında genellikle yazısız hukukla toplumsal düzenin korunması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "ilk",
+      "tore",
+      "kurallari",
+      "yazisiz",
+      "hukukla"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "Ordu-millet anlayışı",
+    "correct_answer": "Toplumun savaş koşullarına sürekli hazırlıklı olması",
+    "wrong_answers": [
+      "Ticaret gelirlerini artırma isteği",
+      "Hükümdarlığın ilahi meşruiyetle açıklanması",
+      "Merkezî birliğin dönem dönem zayıflaması"
+    ],
+    "short_explanation": "Ordu-millet anlayışı ifadesi TYT yorumlarında genellikle toplumun savaş koşullarına sürekli hazırlıklı olması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "ilk",
+      "ordu_millet",
+      "anlayisi",
+      "toplumun",
+      "savas"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "İpek Yolu üzerinde denetim mücadelesi",
+    "correct_answer": "Ticaret gelirlerini artırma isteği",
+    "wrong_answers": [
+      "Yazısız hukukla toplumsal düzenin korunması",
+      "Toplumun savaş koşullarına sürekli hazırlıklı olması",
+      "Geniş coğrafyada yönetim kolaylığı sağlanması"
+    ],
+    "short_explanation": "İpek Yolu üzerinde denetim mücadelesi ifadesi TYT yorumlarında genellikle ticaret gelirlerini artırma isteği sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "ilk",
+      "ipek",
+      "yolu",
+      "uzerinde",
+      "denetim"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "İlk Türk Devletleri",
+    "concept_or_stem": "Konargöçer yaşam biçimi",
+    "correct_answer": "Kalıcı mimari eser sayısının sınırlı kalması",
+    "wrong_answers": [
+      "Kararlarda danışma kültürünün sürdürülmesi",
+      "Yazısız hukukla toplumsal düzenin korunması",
+      "Geniş coğrafyada yönetim kolaylığı sağlanması"
+    ],
+    "short_explanation": "Konargöçer yaşam biçimi ifadesi TYT yorumlarında genellikle kalıcı mimari eser sayısının sınırlı kalması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "ilk",
+      "konargocer",
+      "yasam",
+      "bicimi",
+      "kalici"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "Nizamiye Medreseleri",
+    "correct_answer": "Devlete bağlı ilmi kadroların yetiştirilmesi",
+    "wrong_answers": [
+      "Merkeze bağlı profesyonel askerî sınıf oluşturma",
+      "Vergi gelirleriyle atlı asker yetiştirme",
+      "Ticaret yollarında güvenlik ve konaklama sağlanması"
+    ],
+    "short_explanation": "Nizamiye Medreseleri ifadesi TYT yorumlarında genellikle devlete bağlı ilmi kadroların yetiştirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "turk",
+      "nizamiye",
+      "medreseleri",
+      "devlete",
+      "bagli"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "İkta sistemi",
+    "correct_answer": "Vergi gelirleriyle atlı asker yetiştirme",
+    "wrong_answers": [
+      "Türk-İslam kültür sentezinin güçlenmesi",
+      "Bürokratik işleyişin kurallı hale gelmesi",
+      "Ticaret yollarında güvenlik ve konaklama sağlanması"
+    ],
+    "short_explanation": "İkta sistemi ifadesi TYT yorumlarında genellikle vergi gelirleriyle atlı asker yetiştirme sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "turk",
+      "ikta",
+      "sistemi",
+      "vergi",
+      "gelirleriyle"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "Gulam sistemi",
+    "correct_answer": "Merkeze bağlı profesyonel askerî sınıf oluşturma",
+    "wrong_answers": [
+      "Bürokratik işleyişin kurallı hale gelmesi",
+      "Türk-İslam kültür sentezinin güçlenmesi",
+      "Şehzadelerin yönetim tecrübesi kazanması"
+    ],
+    "short_explanation": "Gulam sistemi ifadesi TYT yorumlarında genellikle merkeze bağlı profesyonel askerî sınıf oluşturma sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "turk",
+      "gulam",
+      "sistemi",
+      "merkeze",
+      "bagli"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "Karahanlılarda Türkçe eserler",
+    "correct_answer": "Türk-İslam kültür sentezinin güçlenmesi",
+    "wrong_answers": [
+      "Ticaret yollarında güvenlik ve konaklama sağlanması",
+      "Devlete bağlı ilmi kadroların yetiştirilmesi",
+      "Bürokratik işleyişin kurallı hale gelmesi"
+    ],
+    "short_explanation": "Karahanlılarda Türkçe eserler ifadesi TYT yorumlarında genellikle türk-i̇slam kültür sentezinin güçlenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "turk",
+      "karahanlilarda",
+      "turkce",
+      "eserler",
+      "turk_islam"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "Ribâtların yaygınlaşması",
+    "correct_answer": "Ticaret yollarında güvenlik ve konaklama sağlanması",
+    "wrong_answers": [
+      "Türk-İslam kültür sentezinin güçlenmesi",
+      "Bürokratik işleyişin kurallı hale gelmesi",
+      "Sosyal hizmetlerin toplum kaynaklarıyla desteklenmesi"
+    ],
+    "short_explanation": "Ribâtların yaygınlaşması ifadesi TYT yorumlarında genellikle ticaret yollarında güvenlik ve konaklama sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "turk",
+      "rib_tlarin",
+      "yayginlasmasi",
+      "ticaret",
+      "yollarinda"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "Divan teşkilatının gelişmesi",
+    "correct_answer": "Bürokratik işleyişin kurallı hale gelmesi",
+    "wrong_answers": [
+      "Sosyal hizmetlerin toplum kaynaklarıyla desteklenmesi",
+      "Devlete bağlı ilmi kadroların yetiştirilmesi",
+      "Ticaret yollarında güvenlik ve konaklama sağlanması"
+    ],
+    "short_explanation": "Divan teşkilatının gelişmesi ifadesi TYT yorumlarında genellikle bürokratik işleyişin kurallı hale gelmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "turk",
+      "divan",
+      "teskilatinin",
+      "gelismesi",
+      "burokratik"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "Atabeylik uygulaması",
+    "correct_answer": "Şehzadelerin yönetim tecrübesi kazanması",
+    "wrong_answers": [
+      "Sosyal hizmetlerin toplum kaynaklarıyla desteklenmesi",
+      "Türk-İslam kültür sentezinin güçlenmesi",
+      "Ticaret yollarında güvenlik ve konaklama sağlanması"
+    ],
+    "short_explanation": "Atabeylik uygulaması ifadesi TYT yorumlarında genellikle şehzadelerin yönetim tecrübesi kazanması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "turk",
+      "atabeylik",
+      "uygulamasi",
+      "sehzadelerin",
+      "yonetim"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Türk-İslam Devletleri",
+    "concept_or_stem": "Vakıf anlayışı",
+    "correct_answer": "Sosyal hizmetlerin toplum kaynaklarıyla desteklenmesi",
+    "wrong_answers": [
+      "Ticaret yollarında güvenlik ve konaklama sağlanması",
+      "Şehzadelerin yönetim tecrübesi kazanması",
+      "Bürokratik işleyişin kurallı hale gelmesi"
+    ],
+    "short_explanation": "Vakıf anlayışı ifadesi TYT yorumlarında genellikle sosyal hizmetlerin toplum kaynaklarıyla desteklenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "turk",
+      "vakif",
+      "anlayisi",
+      "sosyal",
+      "hizmetlerin"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "İskan politikası",
+    "correct_answer": "Fethedilen bölgelerde kalıcılığın artırılması",
+    "wrong_answers": [
+      "Kuruluş döneminde sosyal ve ekonomik taban kazanılması",
+      "Eyalet düzeni ile sipahi gücünün birlikte sürdürülmesi",
+      "Balkan fetihlerinde stratejik üstünlük sağlanması"
+    ],
+    "short_explanation": "İskan politikası ifadesi TYT yorumlarında genellikle fethedilen bölgelerde kalıcılığın artırılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "iskan",
+      "politikasi",
+      "fethedilen",
+      "bolgelerde"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "Tımar sistemi",
+    "correct_answer": "Eyalet düzeni ile sipahi gücünün birlikte sürdürülmesi",
+    "wrong_answers": [
+      "Kuruluş döneminde sosyal ve ekonomik taban kazanılması",
+      "Fethedilen bölgelerde kalıcılığın artırılması",
+      "Farklı toplulukların devlete uyumunun kolaylaştırılması"
+    ],
+    "short_explanation": "Tımar sistemi ifadesi TYT yorumlarında genellikle eyalet düzeni ile sipahi gücünün birlikte sürdürülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "timar",
+      "sistemi",
+      "eyalet",
+      "duzeni"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "İstimalet politikası",
+    "correct_answer": "Farklı toplulukların devlete uyumunun kolaylaştırılması",
+    "wrong_answers": [
+      "Yönetim ve orduda merkeze bağlı kadro oluşturulması",
+      "Balkan fetihlerinde stratejik üstünlük sağlanması",
+      "Dinî toplulukların iç işlerinde özerklikle yönetilmesi"
+    ],
+    "short_explanation": "İstimalet politikası ifadesi TYT yorumlarında genellikle farklı toplulukların devlete uyumunun kolaylaştırılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "istimalet",
+      "politikasi",
+      "farkli",
+      "topluluklarin"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "Ahilerin Osmanlı beyliğine desteği",
+    "correct_answer": "Kuruluş döneminde sosyal ve ekonomik taban kazanılması",
+    "wrong_answers": [
+      "Fethedilen bölgelerde kalıcılığın artırılması",
+      "Osmanlı'nın küresel siyasal ağırlığının artması",
+      "Farklı toplulukların devlete uyumunun kolaylaştırılması"
+    ],
+    "short_explanation": "Ahilerin Osmanlı beyliğine desteği ifadesi TYT yorumlarında genellikle kuruluş döneminde sosyal ve ekonomik taban kazanılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "ahilerin",
+      "beyligine",
+      "destegi",
+      "kurulus"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "Devşirme sistemi",
+    "correct_answer": "Yönetim ve orduda merkeze bağlı kadro oluşturulması",
+    "wrong_answers": [
+      "Balkan fetihlerinde stratejik üstünlük sağlanması",
+      "Eyalet düzeni ile sipahi gücünün birlikte sürdürülmesi",
+      "Kuruluş döneminde sosyal ve ekonomik taban kazanılması"
+    ],
+    "short_explanation": "Devşirme sistemi ifadesi TYT yorumlarında genellikle yönetim ve orduda merkeze bağlı kadro oluşturulması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "devsirme",
+      "sistemi",
+      "yonetim",
+      "orduda"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "Rumeli'ye geçiş",
+    "correct_answer": "Balkan fetihlerinde stratejik üstünlük sağlanması",
+    "wrong_answers": [
+      "Osmanlı'nın küresel siyasal ağırlığının artması",
+      "Merkezî otoritenin askerî olarak güçlendirilmesi",
+      "Farklı toplulukların devlete uyumunun kolaylaştırılması"
+    ],
+    "short_explanation": "Rumeli'ye geçiş ifadesi TYT yorumlarında genellikle balkan fetihlerinde stratejik üstünlük sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "rumeli_ye",
+      "gecis",
+      "balkan",
+      "fetihlerinde"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "Kapıkulu Ocakları",
+    "correct_answer": "Merkezî otoritenin askerî olarak güçlendirilmesi",
+    "wrong_answers": [
+      "Devlet birliğinin yeniden tesis edilmesi",
+      "Kuruluş döneminde sosyal ve ekonomik taban kazanılması",
+      "Balkan fetihlerinde stratejik üstünlük sağlanması"
+    ],
+    "short_explanation": "Kapıkulu Ocakları ifadesi TYT yorumlarında genellikle merkezî otoritenin askerî olarak güçlendirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "kapikulu",
+      "ocaklari",
+      "merkez",
+      "otoritenin"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "Fetret Devri sonrası toparlanma",
+    "correct_answer": "Devlet birliğinin yeniden tesis edilmesi",
+    "wrong_answers": [
+      "Balkan fetihlerinde stratejik üstünlük sağlanması",
+      "Eyalet düzeni ile sipahi gücünün birlikte sürdürülmesi",
+      "Merkezî otoritenin askerî olarak güçlendirilmesi"
+    ],
+    "short_explanation": "Fetret Devri sonrası toparlanma ifadesi TYT yorumlarında genellikle devlet birliğinin yeniden tesis edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "fetret",
+      "devri",
+      "sonrasi",
+      "toparlanma"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "İstanbul'un fethi",
+    "correct_answer": "Osmanlı'nın küresel siyasal ağırlığının artması",
+    "wrong_answers": [
+      "Farklı toplulukların devlete uyumunun kolaylaştırılması",
+      "Balkan fetihlerinde stratejik üstünlük sağlanması",
+      "Devlet birliğinin yeniden tesis edilmesi"
+    ],
+    "short_explanation": "İstanbul'un fethi ifadesi TYT yorumlarında genellikle osmanlı'nın küresel siyasal ağırlığının artması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "osmanli",
+      "istanbul_un",
+      "fethi",
+      "osmanli_nin",
+      "kuresel"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "Osmanlı Kuruluş ve Yükselme",
+    "concept_or_stem": "Millet sistemi",
+    "correct_answer": "Dinî toplulukların iç işlerinde özerklikle yönetilmesi",
+    "wrong_answers": [
+      "Fethedilen bölgelerde kalıcılığın artırılması",
+      "Devlet birliğinin yeniden tesis edilmesi",
+      "Yönetim ve orduda merkeze bağlı kadro oluşturulması"
+    ],
+    "short_explanation": "Millet sistemi ifadesi TYT yorumlarında genellikle dinî toplulukların iç işlerinde özerklikle yönetilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "osmanli",
+      "millet",
+      "sistemi",
+      "topluluklarin",
+      "islerinde"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Enderun Mektebi",
+    "correct_answer": "Üst düzey devlet yönetici kadrosu yetiştirilmesi",
+    "wrong_answers": [
+      "Eğitim ve yargı hizmetlerinin yürütülmesi",
+      "Yerel düzeyde hukuk ve idari denetimin sağlanması",
+      "Sivil idari işlerin organize edilmesi"
+    ],
+    "short_explanation": "Enderun Mektebi ifadesi TYT yorumlarında genellikle üst düzey devlet yönetici kadrosu yetiştirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "enderun",
+      "mektebi",
+      "duzey",
+      "devlet"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "İlmiye sınıfı",
+    "correct_answer": "Eğitim ve yargı hizmetlerinin yürütülmesi",
+    "wrong_answers": [
+      "Merkezî gücün mimari yolla temsil edilmesi",
+      "Hanedan meşruiyetinin törenlerle görünür kılınması",
+      "Yerel düzeyde hukuk ve idari denetimin sağlanması"
+    ],
+    "short_explanation": "İlmiye sınıfı ifadesi TYT yorumlarında genellikle eğitim ve yargı hizmetlerinin yürütülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "ilmiye",
+      "sinifi",
+      "egitim",
+      "yargi"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Mülkiye sınıfı",
+    "correct_answer": "Sivil idari işlerin organize edilmesi",
+    "wrong_answers": [
+      "Merkezî karar alma mekanizmasının işletilmesi",
+      "Askerî güvenliğin ve fetih siyasetinin yürütülmesi",
+      "Yerel düzeyde hukuk ve idari denetimin sağlanması"
+    ],
+    "short_explanation": "Mülkiye sınıfı ifadesi TYT yorumlarında genellikle sivil idari işlerin organize edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "mulkiye",
+      "sinifi",
+      "sivil",
+      "idari"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Seyfiye sınıfı",
+    "correct_answer": "Askerî güvenliğin ve fetih siyasetinin yürütülmesi",
+    "wrong_answers": [
+      "Merkezî karar alma mekanizmasının işletilmesi",
+      "Merkezî gücün mimari yolla temsil edilmesi",
+      "Üst düzey devlet yönetici kadrosu yetiştirilmesi"
+    ],
+    "short_explanation": "Seyfiye sınıfı ifadesi TYT yorumlarında genellikle askerî güvenliğin ve fetih siyasetinin yürütülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "seyfiye",
+      "sinifi",
+      "asker",
+      "guvenligin"
+    ]
+  },
+  {
+    "id": 31,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Lonca teşkilatı",
+    "correct_answer": "Üretimde kalite ve fiyat dengesinin korunması",
+    "wrong_answers": [
+      "Yerel düzeyde hukuk ve idari denetimin sağlanması",
+      "Sivil idari işlerin organize edilmesi",
+      "Üst düzey devlet yönetici kadrosu yetiştirilmesi"
+    ],
+    "short_explanation": "Lonca teşkilatı ifadesi TYT yorumlarında genellikle üretimde kalite ve fiyat dengesinin korunması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "lonca",
+      "teskilati",
+      "uretimde",
+      "kalite"
+    ]
+  },
+  {
+    "id": 32,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Kadı kurumunun taşradaki rolü",
+    "correct_answer": "Yerel düzeyde hukuk ve idari denetimin sağlanması",
+    "wrong_answers": [
+      "Eğitim ve yargı hizmetlerinin yürütülmesi",
+      "Üretimde kalite ve fiyat dengesinin korunması",
+      "Sivil idari işlerin organize edilmesi"
+    ],
+    "short_explanation": "Kadı kurumunun taşradaki rolü ifadesi TYT yorumlarında genellikle yerel düzeyde hukuk ve idari denetimin sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "kadi",
+      "kurumunun",
+      "tasradaki",
+      "rolu"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Vakıf eserleri",
+    "correct_answer": "Toplumsal hizmetlerin kamu bütçesi dışından desteklenmesi",
+    "wrong_answers": [
+      "Askerî güvenliğin ve fetih siyasetinin yürütülmesi",
+      "Hanedan meşruiyetinin törenlerle görünür kılınması",
+      "Üretimde kalite ve fiyat dengesinin korunması"
+    ],
+    "short_explanation": "Vakıf eserleri ifadesi TYT yorumlarında genellikle toplumsal hizmetlerin kamu bütçesi dışından desteklenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "vakif",
+      "eserleri",
+      "toplumsal",
+      "hizmetlerin"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Mimar Sinan yapıları",
+    "correct_answer": "Merkezî gücün mimari yolla temsil edilmesi",
+    "wrong_answers": [
+      "Yerel düzeyde hukuk ve idari denetimin sağlanması",
+      "Üst düzey devlet yönetici kadrosu yetiştirilmesi",
+      "Üretimde kalite ve fiyat dengesinin korunması"
+    ],
+    "short_explanation": "Mimar Sinan yapıları ifadesi TYT yorumlarında genellikle merkezî gücün mimari yolla temsil edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "mimar",
+      "sinan",
+      "yapilari",
+      "merkez"
+    ]
+  },
+  {
+    "id": 35,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Surname şenlikleri",
+    "correct_answer": "Hanedan meşruiyetinin törenlerle görünür kılınması",
+    "wrong_answers": [
+      "Merkezî karar alma mekanizmasının işletilmesi",
+      "Askerî güvenliğin ve fetih siyasetinin yürütülmesi",
+      "Sivil idari işlerin organize edilmesi"
+    ],
+    "short_explanation": "Surname şenlikleri ifadesi TYT yorumlarında genellikle hanedan meşruiyetinin törenlerle görünür kılınması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "osmanli",
+      "surname",
+      "senlikleri",
+      "hanedan",
+      "mesruiyetinin"
+    ]
+  },
+  {
+    "id": 36,
+    "category": "Osmanlı Kültür ve Kurumları",
+    "concept_or_stem": "Divan-ı Hümayun",
+    "correct_answer": "Merkezî karar alma mekanizmasının işletilmesi",
+    "wrong_answers": [
+      "Sivil idari işlerin organize edilmesi",
+      "Toplumsal hizmetlerin kamu bütçesi dışından desteklenmesi",
+      "Üst düzey devlet yönetici kadrosu yetiştirilmesi"
+    ],
+    "short_explanation": "Divan-ı Hümayun ifadesi TYT yorumlarında genellikle merkezî karar alma mekanizmasının işletilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "osmanli",
+      "divan_i",
+      "humayun",
+      "merkez",
+      "karar"
+    ]
+  },
+  {
+    "id": 37,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "Coğrafi keşiflerin etkisi",
+    "correct_answer": "Osmanlı'nın transit ticaret gelirlerinin azalması",
+    "wrong_answers": [
+      "Osmanlı'da ıslahat arayışlarının hızlanması",
+      "Eyalet merkezli asker kaynağının zayıflaması",
+      "Yerli ekonominin dış rekabet karşısında zorlanması"
+    ],
+    "short_explanation": "Coğrafi keşiflerin etkisi ifadesi TYT yorumlarında genellikle osmanlı'nın transit ticaret gelirlerinin azalması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "cografi",
+      "kesiflerin",
+      "etkisi",
+      "osmanli_nin"
+    ]
+  },
+  {
+    "id": 38,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "Yeniçeri Ocağı'nın bozulması",
+    "correct_answer": "Askerî disiplin ve savaş etkinliğinin düşmesi",
+    "wrong_answers": [
+      "Osmanlı'nın transit ticaret gelirlerinin azalması",
+      "Taşrada üretim ve güvenlik düzeninin sarsılması",
+      "Osmanlı'da ıslahat arayışlarının hızlanması"
+    ],
+    "short_explanation": "Yeniçeri Ocağı'nın bozulması ifadesi TYT yorumlarında genellikle askerî disiplin ve savaş etkinliğinin düşmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "yeniceri",
+      "ocagi_nin",
+      "bozulmasi",
+      "asker"
+    ]
+  },
+  {
+    "id": 39,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "Celali isyanları",
+    "correct_answer": "Taşrada üretim ve güvenlik düzeninin sarsılması",
+    "wrong_answers": [
+      "Kısa vadeli gelir sağlanırken halk baskısının artması",
+      "Osmanlı'da ıslahat arayışlarının hızlanması",
+      "Osmanlı'nın transit ticaret gelirlerinin azalması"
+    ],
+    "short_explanation": "Celali isyanları ifadesi TYT yorumlarında genellikle taşrada üretim ve güvenlik düzeninin sarsılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "osmanli",
+      "celali",
+      "isyanlari",
+      "tasrada",
+      "uretim"
+    ]
+  },
+  {
+    "id": 40,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "Tımar sisteminin çözülmesi",
+    "correct_answer": "Eyalet merkezli asker kaynağının zayıflaması",
+    "wrong_answers": [
+      "Kısa vadeli gelir sağlanırken halk baskısının artması",
+      "Askerî disiplin ve savaş etkinliğinin düşmesi",
+      "Batı etkili kültürel dönüşümün başlaması"
+    ],
+    "short_explanation": "Tımar sisteminin çözülmesi ifadesi TYT yorumlarında genellikle eyalet merkezli asker kaynağının zayıflaması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "timar",
+      "sisteminin",
+      "cozulmesi",
+      "eyalet"
+    ]
+  },
+  {
+    "id": 41,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "İltizamın yaygınlaşması",
+    "correct_answer": "Kısa vadeli gelir sağlanırken halk baskısının artması",
+    "wrong_answers": [
+      "Yerli ekonominin dış rekabet karşısında zorlanması",
+      "Eyalet merkezli asker kaynağının zayıflaması",
+      "Taşrada üretim ve güvenlik düzeninin sarsılması"
+    ],
+    "short_explanation": "İltizamın yaygınlaşması ifadesi TYT yorumlarında genellikle kısa vadeli gelir sağlanırken halk baskısının artması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "iltizamin",
+      "yayginlasmasi",
+      "kisa",
+      "vadeli"
+    ]
+  },
+  {
+    "id": 42,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "Avrupa'da teknik savaş üstünlüğü",
+    "correct_answer": "Osmanlı'da ıslahat arayışlarının hızlanması",
+    "wrong_answers": [
+      "Yerli ekonominin dış rekabet karşısında zorlanması",
+      "Eyalet merkezli asker kaynağının zayıflaması",
+      "Taşrada üretim ve güvenlik düzeninin sarsılması"
+    ],
+    "short_explanation": "Avrupa'da teknik savaş üstünlüğü ifadesi TYT yorumlarında genellikle osmanlı'da ıslahat arayışlarının hızlanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "osmanli",
+      "avrupa_da",
+      "teknik",
+      "savas",
+      "ustunlugu"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "Kapitülasyonların genişletilmesi",
+    "correct_answer": "Yerli ekonominin dış rekabet karşısında zorlanması",
+    "wrong_answers": [
+      "Batı etkili kültürel dönüşümün başlaması",
+      "Osmanlı'da ıslahat arayışlarının hızlanması",
+      "Taşrada üretim ve güvenlik düzeninin sarsılması"
+    ],
+    "short_explanation": "Kapitülasyonların genişletilmesi ifadesi TYT yorumlarında genellikle yerli ekonominin dış rekabet karşısında zorlanması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "osmanli",
+      "kapitulasyonlarin",
+      "genisletilmesi",
+      "yerli",
+      "ekonominin"
+    ]
+  },
+  {
+    "id": 44,
+    "category": "Osmanlı Dönüşüm ve Neden-Sonuç",
+    "concept_or_stem": "Lale Devri yenilikleri",
+    "correct_answer": "Batı etkili kültürel dönüşümün başlaması",
+    "wrong_answers": [
+      "Yerli ekonominin dış rekabet karşısında zorlanması",
+      "Osmanlı'da ıslahat arayışlarının hızlanması",
+      "Askerî disiplin ve savaş etkinliğinin düşmesi"
+    ],
+    "short_explanation": "Lale Devri yenilikleri ifadesi TYT yorumlarında genellikle batı etkili kültürel dönüşümün başlaması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "osmanli",
+      "lale",
+      "devri",
+      "yenilikleri",
+      "bati"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Tanzimat Fermanı",
+    "correct_answer": "Can, mal ve namus güvenliğinin hukukla güvenceye alınması",
+    "wrong_answers": [
+      "Fikir hayatının daha canlı hale gelmesi",
+      "Gayrimüslimlere tanınan hakların genişletilmesi",
+      "Taşra yönetiminde idari modernleşmenin güçlenmesi"
+    ],
+    "short_explanation": "Tanzimat Fermanı ifadesi TYT yorumlarında genellikle can, mal ve namus güvenliğinin hukukla güvenceye alınması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "tanzimat",
+      "fermani",
+      "namus",
+      "guvenliginin",
+      "hukukla"
+    ]
+  },
+  {
+    "id": 46,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Islahat Fermanı",
+    "correct_answer": "Gayrimüslimlere tanınan hakların genişletilmesi",
+    "wrong_answers": [
+      "Anayasal düzenin yeniden yürürlüğe girmesi",
+      "Devlet bütünlüğünü ortak aidiyetle koruma çabası",
+      "Merkezî denetimin taşrada zorlaşması"
+    ],
+    "short_explanation": "Islahat Fermanı ifadesi TYT yorumlarında genellikle gayrimüslimlere tanınan hakların genişletilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "tanzimat",
+      "islahat",
+      "fermani",
+      "gayrimuslimlere",
+      "taninan"
+    ]
+  },
+  {
+    "id": 47,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "I. Meşrutiyet",
+    "correct_answer": "Meclisli yönetime geçişin denenmesi",
+    "wrong_answers": [
+      "Farklı unsurları siyasal birlik içinde tutma hedefi",
+      "Can, mal ve namus güvenliğinin hukukla güvenceye alınması",
+      "Taşra güçlerinin siyasal varlığının kabul edilmesi"
+    ],
+    "short_explanation": "I. Meşrutiyet ifadesi TYT yorumlarında genellikle meclisli yönetime geçişin denenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "tanzimat",
+      "mesrutiyet",
+      "meclisli",
+      "yonetime",
+      "gecisin"
+    ]
+  },
+  {
+    "id": 48,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Kanun-ı Esasi",
+    "correct_answer": "Padişah yetkilerinin anayasal çerçeveye alınması",
+    "wrong_answers": [
+      "Farklı unsurları siyasal birlik içinde tutma hedefi",
+      "Anayasal düzenin yeniden yürürlüğe girmesi",
+      "Devlet bütünlüğünü ortak aidiyetle koruma çabası"
+    ],
+    "short_explanation": "Kanun-ı Esasi ifadesi TYT yorumlarında genellikle padişah yetkilerinin anayasal çerçeveye alınması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "tanzimat",
+      "kanun_i",
+      "esasi",
+      "padisah",
+      "yetkilerinin"
+    ]
+  },
+  {
+    "id": 49,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "II. Meşrutiyet'in ilanı",
+    "correct_answer": "Anayasal düzenin yeniden yürürlüğe girmesi",
+    "wrong_answers": [
+      "Taşra yönetiminde idari modernleşmenin güçlenmesi",
+      "Can, mal ve namus güvenliğinin hukukla güvenceye alınması",
+      "Farklı unsurları siyasal birlik içinde tutma hedefi"
+    ],
+    "short_explanation": "II. Meşrutiyet'in ilanı ifadesi TYT yorumlarında genellikle anayasal düzenin yeniden yürürlüğe girmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "tanzimat",
+      "mesrutiyet_in",
+      "ilani",
+      "anayasal",
+      "duzenin"
+    ]
+  },
+  {
+    "id": 50,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Meclis-i Mebusan",
+    "correct_answer": "Temsil ilkesinin kurumlaşması",
+    "wrong_answers": [
+      "Padişah yetkilerinin anayasal çerçeveye alınması",
+      "Taşra güçlerinin siyasal varlığının kabul edilmesi",
+      "Taşra yönetiminde idari modernleşmenin güçlenmesi"
+    ],
+    "short_explanation": "Meclis-i Mebusan ifadesi TYT yorumlarında genellikle temsil ilkesinin kurumlaşması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "tanzimat",
+      "meclis_i",
+      "mebusan",
+      "temsil",
+      "ilkesinin"
+    ]
+  },
+  {
+    "id": 51,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Osmanlıcılık düşüncesi",
+    "correct_answer": "Devlet bütünlüğünü ortak aidiyetle koruma çabası",
+    "wrong_answers": [
+      "Meclisli yönetime geçişin denenmesi",
+      "Padişah yetkilerinin anayasal çerçeveye alınması",
+      "Anayasal düzenin yeniden yürürlüğe girmesi"
+    ],
+    "short_explanation": "Osmanlıcılık düşüncesi ifadesi TYT yorumlarında genellikle devlet bütünlüğünü ortak aidiyetle koruma çabası sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "tanzimat",
+      "osmanlicilik",
+      "dusuncesi",
+      "devlet",
+      "butunlugunu"
+    ]
+  },
+  {
+    "id": 52,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "İttihad-ı anasır yaklaşımı",
+    "correct_answer": "Farklı unsurları siyasal birlik içinde tutma hedefi",
+    "wrong_answers": [
+      "Padişah yetkilerinin anayasal çerçeveye alınması",
+      "Temsil ilkesinin kurumlaşması",
+      "Fikir hayatının daha canlı hale gelmesi"
+    ],
+    "short_explanation": "İttihad-ı anasır yaklaşımı ifadesi TYT yorumlarında genellikle farklı unsurları siyasal birlik içinde tutma hedefi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "tanzimat",
+      "ittihad_i",
+      "anasir",
+      "yaklasimi",
+      "farkli"
+    ]
+  },
+  {
+    "id": 53,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "II. Meşrutiyet'te basın özgürlüğünün artması",
+    "correct_answer": "Fikir hayatının daha canlı hale gelmesi",
+    "wrong_answers": [
+      "Padişah yetkilerinin anayasal çerçeveye alınması",
+      "Meclisli yönetime geçişin denenmesi",
+      "Can, mal ve namus güvenliğinin hukukla güvenceye alınması"
+    ],
+    "short_explanation": "II. Meşrutiyet'te basın özgürlüğünün artması ifadesi TYT yorumlarında genellikle fikir hayatının daha canlı hale gelmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "tanzimat",
+      "mesrutiyet_te",
+      "basin",
+      "ozgurlugunun",
+      "artmasi"
+    ]
+  },
+  {
+    "id": 54,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Sened-i İttifak",
+    "correct_answer": "Taşra güçlerinin siyasal varlığının kabul edilmesi",
+    "wrong_answers": [
+      "Anayasal düzenin yeniden yürürlüğe girmesi",
+      "Farklı unsurları siyasal birlik içinde tutma hedefi",
+      "Taşra yönetiminde idari modernleşmenin güçlenmesi"
+    ],
+    "short_explanation": "Sened-i İttifak ifadesi TYT yorumlarında genellikle taşra güçlerinin siyasal varlığının kabul edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "tanzimat",
+      "sened_i",
+      "ittifak",
+      "tasra",
+      "guclerinin"
+    ]
+  },
+  {
+    "id": 55,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Vilayet Nizamnamesi",
+    "correct_answer": "Taşra yönetiminde idari modernleşmenin güçlenmesi",
+    "wrong_answers": [
+      "Merkezî denetimin taşrada zorlaşması",
+      "Temsil ilkesinin kurumlaşması",
+      "Taşra güçlerinin siyasal varlığının kabul edilmesi"
+    ],
+    "short_explanation": "Vilayet Nizamnamesi ifadesi TYT yorumlarında genellikle taşra yönetiminde idari modernleşmenin güçlenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "tanzimat",
+      "vilayet",
+      "nizamnamesi",
+      "tasra",
+      "yonetiminde"
+    ]
+  },
+  {
+    "id": 56,
+    "category": "Tanzimat, Islahat ve Meşrutiyet",
+    "concept_or_stem": "Ayanların etkisinin artması",
+    "correct_answer": "Merkezî denetimin taşrada zorlaşması",
+    "wrong_answers": [
+      "Farklı unsurları siyasal birlik içinde tutma hedefi",
+      "Gayrimüslimlere tanınan hakların genişletilmesi",
+      "Taşra güçlerinin siyasal varlığının kabul edilmesi"
+    ],
+    "short_explanation": "Ayanların etkisinin artması ifadesi TYT yorumlarında genellikle merkezî denetimin taşrada zorlaşması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "tanzimat",
+      "ayanlarin",
+      "etkisinin",
+      "artmasi",
+      "merkez"
+    ]
+  },
+  {
+    "id": 57,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "Trablusgarp'ta gönüllü subay direnişi",
+    "correct_answer": "Düzenli ordu olmadan yerel savunma örgütlenmesi",
+    "wrong_answers": [
+      "Osmanlı'nın Balkanlardaki otorite kaybının derinleşmesi",
+      "Rumeli'de demografik ve siyasi kayıpların artması",
+      "Midye-Enez hattının sınır kabul edilmesi"
+    ],
+    "short_explanation": "Trablusgarp'ta gönüllü subay direnişi ifadesi TYT yorumlarında genellikle düzenli ordu olmadan yerel savunma örgütlenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "trablusgarp",
+      "trablusgarp_ta",
+      "gonullu",
+      "subay",
+      "direnisi"
+    ]
+  },
+  {
+    "id": 58,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "Uşi Antlaşması",
+    "correct_answer": "Osmanlı'nın Kuzey Afrika'daki son toprağını kaybetmesi",
+    "wrong_answers": [
+      "Komuta bütünlüğünün zayıflaması",
+      "Osmanlı'nın Balkanlardaki otorite kaybının derinleşmesi",
+      "Midye-Enez hattının sınır kabul edilmesi"
+    ],
+    "short_explanation": "Uşi Antlaşması ifadesi TYT yorumlarında genellikle osmanlı'nın kuzey afrika'daki son toprağını kaybetmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "trablusgarp",
+      "usi",
+      "antlasmasi",
+      "osmanli_nin",
+      "kuzey"
+    ]
+  },
+  {
+    "id": 59,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "Balkan Savaşları yenilgileri",
+    "correct_answer": "Rumeli'de demografik ve siyasi kayıpların artması",
+    "wrong_answers": [
+      "Osmanlı'nın Kuzey Afrika'daki son toprağını kaybetmesi",
+      "Düzenli ordu olmadan yerel savunma örgütlenmesi",
+      "Anadolu'da nüfus hareketliliğinin hızlanması"
+    ],
+    "short_explanation": "Balkan Savaşları yenilgileri ifadesi TYT yorumlarında genellikle rumeli'de demografik ve siyasi kayıpların artması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "trablusgarp",
+      "balkan",
+      "savaslari",
+      "yenilgileri",
+      "rumeli_de"
+    ]
+  },
+  {
+    "id": 60,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "II. Balkan Savaşı'nda Edirne'nin geri alınması",
+    "correct_answer": "Uygun diplomatik ortamın askerî fırsata dönüştürülmesi",
+    "wrong_answers": [
+      "Osmanlı'nın Balkanlardaki otorite kaybının derinleşmesi",
+      "Komuta bütünlüğünün zayıflaması",
+      "Düzenli ordu olmadan yerel savunma örgütlenmesi"
+    ],
+    "short_explanation": "II. Balkan Savaşı'nda Edirne'nin geri alınması ifadesi TYT yorumlarında genellikle uygun diplomatik ortamın askerî fırsata dönüştürülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "trablusgarp",
+      "balkan",
+      "savasi_nda",
+      "edirne_nin",
+      "geri"
+    ]
+  },
+  {
+    "id": 61,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "Londra Antlaşması",
+    "correct_answer": "Midye-Enez hattının sınır kabul edilmesi",
+    "wrong_answers": [
+      "Osmanlı'nın Balkanlardaki otorite kaybının derinleşmesi",
+      "Rumeli'de demografik ve siyasi kayıpların artması",
+      "Uygun diplomatik ortamın askerî fırsata dönüştürülmesi"
+    ],
+    "short_explanation": "Londra Antlaşması ifadesi TYT yorumlarında genellikle midye-enez hattının sınır kabul edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "trablusgarp",
+      "londra",
+      "antlasmasi",
+      "midye_enez",
+      "hattinin"
+    ]
+  },
+  {
+    "id": 62,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "Balkan yenilgileri sonrası göçler",
+    "correct_answer": "Anadolu'da nüfus hareketliliğinin hızlanması",
+    "wrong_answers": [
+      "Osmanlı'nın Kuzey Afrika'daki son toprağını kaybetmesi",
+      "Osmanlı'nın Balkanlardaki otorite kaybının derinleşmesi",
+      "Uygun diplomatik ortamın askerî fırsata dönüştürülmesi"
+    ],
+    "short_explanation": "Balkan yenilgileri sonrası göçler ifadesi TYT yorumlarında genellikle anadolu'da nüfus hareketliliğinin hızlanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "trablusgarp",
+      "balkan",
+      "yenilgileri",
+      "sonrasi",
+      "gocler"
+    ]
+  },
+  {
+    "id": 63,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "Ordu-siyaset ilişkilerindeki gerilim",
+    "correct_answer": "Komuta bütünlüğünün zayıflaması",
+    "wrong_answers": [
+      "Düzenli ordu olmadan yerel savunma örgütlenmesi",
+      "Osmanlı'nın Kuzey Afrika'daki son toprağını kaybetmesi",
+      "Uygun diplomatik ortamın askerî fırsata dönüştürülmesi"
+    ],
+    "short_explanation": "Ordu-siyaset ilişkilerindeki gerilim ifadesi TYT yorumlarında genellikle komuta bütünlüğünün zayıflaması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "trablusgarp",
+      "ordu_siyaset",
+      "iliskilerindeki",
+      "gerilim",
+      "komuta"
+    ]
+  },
+  {
+    "id": 64,
+    "category": "Trablusgarp ve Balkan Savaşları",
+    "concept_or_stem": "Bulgaristan'ın bağımsızlığı",
+    "correct_answer": "Osmanlı'nın Balkanlardaki otorite kaybının derinleşmesi",
+    "wrong_answers": [
+      "Midye-Enez hattının sınır kabul edilmesi",
+      "Anadolu'da nüfus hareketliliğinin hızlanması",
+      "Düzenli ordu olmadan yerel savunma örgütlenmesi"
+    ],
+    "short_explanation": "Bulgaristan'ın bağımsızlığı ifadesi TYT yorumlarında genellikle osmanlı'nın balkanlardaki otorite kaybının derinleşmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "trablusgarp",
+      "bulgaristan_in",
+      "bagimsizligi",
+      "osmanli_nin",
+      "balkanlardaki"
+    ]
+  },
+  {
+    "id": 65,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Osmanlı'nın Almanya yanında savaşa girmesi",
+    "correct_answer": "Kaybedilen bölgeleri geri alma umudunun etkili olması",
+    "wrong_answers": [
+      "İtilafların boğaz hedeflerinin engellenmesi",
+      "İklim ve lojistik planlamanın savaş sonucunu belirlemesi",
+      "Ekonomi ve insan gücünde ciddi kayıplar oluşması"
+    ],
+    "short_explanation": "Osmanlı'nın Almanya yanında savaşa girmesi ifadesi TYT yorumlarında genellikle kaybedilen bölgeleri geri alma umudunun etkili olması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "i",
+      "osmanli_nin",
+      "almanya",
+      "yaninda",
+      "savasa"
+    ]
+  },
+  {
+    "id": 66,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Sarıkamış Harekâtı",
+    "correct_answer": "İklim ve lojistik planlamanın savaş sonucunu belirlemesi",
+    "wrong_answers": [
+      "Kaybedilen bölgeleri geri alma umudunun etkili olması",
+      "Ekonomi ve insan gücünde ciddi kayıplar oluşması",
+      "Orta Doğu'nun paylaşım planlarının gizlice yapılması"
+    ],
+    "short_explanation": "Sarıkamış Harekâtı ifadesi TYT yorumlarında genellikle i̇klim ve lojistik planlamanın savaş sonucunu belirlemesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "i",
+      "sarikamis",
+      "harek_ti",
+      "iklim",
+      "lojistik"
+    ]
+  },
+  {
+    "id": 67,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Çanakkale Cephesi direnişi",
+    "correct_answer": "İtilafların boğaz hedeflerinin engellenmesi",
+    "wrong_answers": [
+      "Ekonomi ve insan gücünde ciddi kayıplar oluşması",
+      "İngiltere'nin sömürge bağlantısına baskı kurma girişimi",
+      "Orta Doğu'nun paylaşım planlarının gizlice yapılması"
+    ],
+    "short_explanation": "Çanakkale Cephesi direnişi ifadesi TYT yorumlarında genellikle i̇tilafların boğaz hedeflerinin engellenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "i",
+      "canakkale",
+      "cephesi",
+      "direnisi",
+      "itilaflarin"
+    ]
+  },
+  {
+    "id": 68,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Kanal Cephesi",
+    "correct_answer": "İngiltere'nin sömürge bağlantısına baskı kurma girişimi",
+    "wrong_answers": [
+      "Barış umudu doğurmasına rağmen işgalleri durduramaması",
+      "Orta Doğu'nun paylaşım planlarının gizlice yapılması",
+      "Kaybedilen bölgeleri geri alma umudunun etkili olması"
+    ],
+    "short_explanation": "Kanal Cephesi ifadesi TYT yorumlarında genellikle i̇ngiltere'nin sömürge bağlantısına baskı kurma girişimi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "i",
+      "kanal",
+      "cephesi",
+      "ingiltere_nin",
+      "somurge"
+    ]
+  },
+  {
+    "id": 69,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Hicaz ve Yemen gelişmeleri",
+    "correct_answer": "Arap isyanlarının Osmanlı cephe gücünü zayıflatması",
+    "wrong_answers": [
+      "İtilafların boğaz hedeflerinin engellenmesi",
+      "Ekonomi ve insan gücünde ciddi kayıplar oluşması",
+      "İklim ve lojistik planlamanın savaş sonucunu belirlemesi"
+    ],
+    "short_explanation": "Hicaz ve Yemen gelişmeleri ifadesi TYT yorumlarında genellikle arap isyanlarının osmanlı cephe gücünü zayıflatması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "i",
+      "hicaz",
+      "yemen",
+      "gelismeleri",
+      "arap"
+    ]
+  },
+  {
+    "id": 70,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Kut'ül Amare başarısı",
+    "correct_answer": "Irak cephesinde geçici bir moral üstünlüğü sağlanması",
+    "wrong_answers": [
+      "İtilafların boğaz hedeflerinin engellenmesi",
+      "Arap isyanlarının Osmanlı cephe gücünü zayıflatması",
+      "Osmanlı'nın Almanya ile kara bağlantısının kesilmesi"
+    ],
+    "short_explanation": "Kut'ül Amare başarısı ifadesi TYT yorumlarında genellikle irak cephesinde geçici bir moral üstünlüğü sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "i",
+      "kut_ul",
+      "amare",
+      "basarisi",
+      "irak"
+    ]
+  },
+  {
+    "id": 71,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Savaşın genel yıpratıcı etkisi",
+    "correct_answer": "Ekonomi ve insan gücünde ciddi kayıplar oluşması",
+    "wrong_answers": [
+      "İklim ve lojistik planlamanın savaş sonucunu belirlemesi",
+      "Barış umudu doğurmasına rağmen işgalleri durduramaması",
+      "Kaybedilen bölgeleri geri alma umudunun etkili olması"
+    ],
+    "short_explanation": "Savaşın genel yıpratıcı etkisi ifadesi TYT yorumlarında genellikle ekonomi ve insan gücünde ciddi kayıplar oluşması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "i",
+      "savasin",
+      "genel",
+      "yipratici",
+      "etkisi"
+    ]
+  },
+  {
+    "id": 72,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Sykes-Picot Anlaşması",
+    "correct_answer": "Orta Doğu'nun paylaşım planlarının gizlice yapılması",
+    "wrong_answers": [
+      "Kaybedilen bölgeleri geri alma umudunun etkili olması",
+      "Irak cephesinde geçici bir moral üstünlüğü sağlanması",
+      "Ekonomi ve insan gücünde ciddi kayıplar oluşması"
+    ],
+    "short_explanation": "Sykes-Picot Anlaşması ifadesi TYT yorumlarında genellikle orta doğu'nun paylaşım planlarının gizlice yapılması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "i",
+      "sykes_picot",
+      "anlasmasi",
+      "orta",
+      "dogu_nun"
+    ]
+  },
+  {
+    "id": 73,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Wilson İlkeleri",
+    "correct_answer": "Barış umudu doğurmasına rağmen işgalleri durduramaması",
+    "wrong_answers": [
+      "İtilafların boğaz hedeflerinin engellenmesi",
+      "Kaybedilen bölgeleri geri alma umudunun etkili olması",
+      "Ekonomi ve insan gücünde ciddi kayıplar oluşması"
+    ],
+    "short_explanation": "Wilson İlkeleri ifadesi TYT yorumlarında genellikle barış umudu doğurmasına rağmen işgalleri durduramaması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "i",
+      "wilson",
+      "ilkeleri",
+      "baris",
+      "umudu"
+    ]
+  },
+  {
+    "id": 74,
+    "category": "I. Dünya Savaşı",
+    "concept_or_stem": "Bulgaristan'ın savaştan çekilmesi",
+    "correct_answer": "Osmanlı'nın Almanya ile kara bağlantısının kesilmesi",
+    "wrong_answers": [
+      "Barış umudu doğurmasına rağmen işgalleri durduramaması",
+      "Ekonomi ve insan gücünde ciddi kayıplar oluşması",
+      "Kaybedilen bölgeleri geri alma umudunun etkili olması"
+    ],
+    "short_explanation": "Bulgaristan'ın savaştan çekilmesi ifadesi TYT yorumlarında genellikle osmanlı'nın almanya ile kara bağlantısının kesilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "i",
+      "bulgaristan_in",
+      "savastan",
+      "cekilmesi",
+      "osmanli_nin"
+    ]
+  },
+  {
+    "id": 75,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Mondros Ateşkes Antlaşması'nın 7. maddesi",
+    "correct_answer": "İtilaf işgallerine hukuki dayanak oluşturulması",
+    "wrong_answers": [
+      "İşgallere karşı protesto bilincinin yaygınlaştırılması",
+      "Ankara'da yeni bir meclis açılmasının zorunlu hale gelmesi",
+      "Kongre hareketini dağıtma girişiminin başarısız kalması"
+    ],
+    "short_explanation": "Mondros Ateşkes Antlaşması'nın 7. maddesi ifadesi TYT yorumlarında genellikle i̇tilaf işgallerine hukuki dayanak oluşturulması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "mondros",
+      "ateskes",
+      "antlasmasi_nin",
+      "maddesi",
+      "itilaf"
+    ]
+  },
+  {
+    "id": 76,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Mondros'un 24. maddesi",
+    "correct_answer": "Doğu Anadolu üzerinde Ermeni devleti taleplerinin güçlenmesi",
+    "wrong_answers": [
+      "Direniş cemiyetlerinin tek merkezde birleştirilmesi",
+      "İtilaf işgallerine hukuki dayanak oluşturulması",
+      "Milli mücadelenin yürütme gücü gibi çalışması"
+    ],
+    "short_explanation": "Mondros'un 24. maddesi ifadesi TYT yorumlarında genellikle doğu anadolu üzerinde ermeni devleti taleplerinin güçlenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "mondros",
+      "mondros_un",
+      "maddesi",
+      "dogu",
+      "anadolu"
+    ]
+  },
+  {
+    "id": 77,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "İzmir'in işgali",
+    "correct_answer": "Ulusal direnişin kitlesel olarak hız kazanması",
+    "wrong_answers": [
+      "İşgallere karşı protesto bilincinin yaygınlaştırılması",
+      "Doğu Anadolu üzerinde Ermeni devleti taleplerinin güçlenmesi",
+      "Kongre hareketini dağıtma girişiminin başarısız kalması"
+    ],
+    "short_explanation": "İzmir'in işgali ifadesi TYT yorumlarında genellikle ulusal direnişin kitlesel olarak hız kazanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "mondros",
+      "izmir_in",
+      "isgali",
+      "ulusal",
+      "direnisin"
+    ]
+  },
+  {
+    "id": 78,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Havza Genelgesi",
+    "correct_answer": "İşgallere karşı protesto bilincinin yaygınlaştırılması",
+    "wrong_answers": [
+      "Ankara'da yeni bir meclis açılmasının zorunlu hale gelmesi",
+      "İtilaf işgallerine hukuki dayanak oluşturulması",
+      "Direniş cemiyetlerinin tek merkezde birleştirilmesi"
+    ],
+    "short_explanation": "Havza Genelgesi ifadesi TYT yorumlarında genellikle i̇şgallere karşı protesto bilincinin yaygınlaştırılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "mondros",
+      "havza",
+      "genelgesi",
+      "isgallere",
+      "karsi"
+    ]
+  },
+  {
+    "id": 79,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Amasya Genelgesi",
+    "correct_answer": "Milli mücadelenin amaç ve yönteminin ilan edilmesi",
+    "wrong_answers": [
+      "Kongre hareketini dağıtma girişiminin başarısız kalması",
+      "Bağımsızlık hedefinin siyasal çerçeveye kavuşması",
+      "Milli sınırlar içinde vatanın bölünmezliğinin vurgulanması"
+    ],
+    "short_explanation": "Amasya Genelgesi ifadesi TYT yorumlarında genellikle milli mücadelenin amaç ve yönteminin ilan edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "mondros",
+      "amasya",
+      "genelgesi",
+      "milli",
+      "mucadelenin"
+    ]
+  },
+  {
+    "id": 80,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Erzurum Kongresi",
+    "correct_answer": "Milli sınırlar içinde vatanın bölünmezliğinin vurgulanması",
+    "wrong_answers": [
+      "Milli mücadelenin amaç ve yönteminin ilan edilmesi",
+      "Direniş cemiyetlerinin tek merkezde birleştirilmesi",
+      "Bağımsızlık hedefinin siyasal çerçeveye kavuşması"
+    ],
+    "short_explanation": "Erzurum Kongresi ifadesi TYT yorumlarında genellikle milli sınırlar içinde vatanın bölünmezliğinin vurgulanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "mondros",
+      "erzurum",
+      "kongresi",
+      "milli",
+      "sinirlar"
+    ]
+  },
+  {
+    "id": 81,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Sivas Kongresi",
+    "correct_answer": "Direniş cemiyetlerinin tek merkezde birleştirilmesi",
+    "wrong_answers": [
+      "Milli mücadelenin amaç ve yönteminin ilan edilmesi",
+      "Milli mücadelenin yürütme gücü gibi çalışması",
+      "Doğu Anadolu üzerinde Ermeni devleti taleplerinin güçlenmesi"
+    ],
+    "short_explanation": "Sivas Kongresi ifadesi TYT yorumlarında genellikle direniş cemiyetlerinin tek merkezde birleştirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "mondros",
+      "sivas",
+      "kongresi",
+      "direnis",
+      "cemiyetlerinin"
+    ]
+  },
+  {
+    "id": 82,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Damat Ferit Paşa hükümetinin tutumu",
+    "correct_answer": "İstanbul yönetimi ile milli hareketin çatışması",
+    "wrong_answers": [
+      "Doğu Anadolu üzerinde Ermeni devleti taleplerinin güçlenmesi",
+      "Ulusal direnişin kitlesel olarak hız kazanması",
+      "Kongre hareketini dağıtma girişiminin başarısız kalması"
+    ],
+    "short_explanation": "Damat Ferit Paşa hükümetinin tutumu ifadesi TYT yorumlarında genellikle i̇stanbul yönetimi ile milli hareketin çatışması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "mondros",
+      "damat",
+      "ferit",
+      "pasa",
+      "hukumetinin"
+    ]
+  },
+  {
+    "id": 83,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Ali Galip Olayı",
+    "correct_answer": "Kongre hareketini dağıtma girişiminin başarısız kalması",
+    "wrong_answers": [
+      "Milli mücadelenin amaç ve yönteminin ilan edilmesi",
+      "Milli mücadelenin yürütme gücü gibi çalışması",
+      "Milli sınırlar içinde vatanın bölünmezliğinin vurgulanması"
+    ],
+    "short_explanation": "Ali Galip Olayı ifadesi TYT yorumlarında genellikle kongre hareketini dağıtma girişiminin başarısız kalması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "mondros",
+      "ali",
+      "galip",
+      "olayi",
+      "kongre"
+    ]
+  },
+  {
+    "id": 84,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Temsil Heyeti",
+    "correct_answer": "Milli mücadelenin yürütme gücü gibi çalışması",
+    "wrong_answers": [
+      "İşgallere karşı protesto bilincinin yaygınlaştırılması",
+      "Direniş cemiyetlerinin tek merkezde birleştirilmesi",
+      "Kongre hareketini dağıtma girişiminin başarısız kalması"
+    ],
+    "short_explanation": "Temsil Heyeti ifadesi TYT yorumlarında genellikle milli mücadelenin yürütme gücü gibi çalışması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "mondros",
+      "temsil",
+      "heyeti",
+      "milli",
+      "mucadelenin"
+    ]
+  },
+  {
+    "id": 85,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "Misak-ı Milli kararlarının ilanı",
+    "correct_answer": "Bağımsızlık hedefinin siyasal çerçeveye kavuşması",
+    "wrong_answers": [
+      "Kongre hareketini dağıtma girişiminin başarısız kalması",
+      "İstanbul yönetimi ile milli hareketin çatışması",
+      "Milli mücadelenin amaç ve yönteminin ilan edilmesi"
+    ],
+    "short_explanation": "Misak-ı Milli kararlarının ilanı ifadesi TYT yorumlarında genellikle bağımsızlık hedefinin siyasal çerçeveye kavuşması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "mondros",
+      "misak_i",
+      "milli",
+      "kararlarinin",
+      "ilani"
+    ]
+  },
+  {
+    "id": 86,
+    "category": "Mondros, İşgaller ve Kongreler",
+    "concept_or_stem": "16 Mart 1920'de İstanbul'un işgali",
+    "correct_answer": "Ankara'da yeni bir meclis açılmasının zorunlu hale gelmesi",
+    "wrong_answers": [
+      "İşgallere karşı protesto bilincinin yaygınlaştırılması",
+      "İstanbul yönetimi ile milli hareketin çatışması",
+      "Doğu Anadolu üzerinde Ermeni devleti taleplerinin güçlenmesi"
+    ],
+    "short_explanation": "16 Mart 1920'de İstanbul'un işgali ifadesi TYT yorumlarında genellikle ankara'da yeni bir meclis açılmasının zorunlu hale gelmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "mondros",
+      "mart",
+      "1920_de",
+      "istanbul_un",
+      "isgali"
+    ]
+  },
+  {
+    "id": 87,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "TBMM'nin 23 Nisan 1920'de açılması",
+    "correct_answer": "Egemenliğin millete ait olduğunun kurumsallaştırılması",
+    "wrong_answers": [
+      "Olağanüstü koşullarda güçler birliği esasına dayanılması",
+      "İç isyanlara karşı meclis otoritesinin korunması",
+      "Karar alma süreçlerinde askerî yetkinin merkezileştirilmesi"
+    ],
+    "short_explanation": "TBMM'nin 23 Nisan 1920'de açılması ifadesi TYT yorumlarında genellikle egemenliğin millete ait olduğunun kurumsallaştırılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "misak",
+      "tbmm_nin",
+      "nisan",
+      "1920_de",
+      "acilmasi"
+    ]
+  },
+  {
+    "id": 88,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "Hıyanet-i Vataniye Kanunu",
+    "correct_answer": "İç isyanlara karşı meclis otoritesinin korunması",
+    "wrong_answers": [
+      "Egemenliğin millete ait olduğunun kurumsallaştırılması",
+      "Dağınık direnişten planlı askeri yapıya geçilmesi",
+      "Cephe gerisinde hızlı yargı ile düzenin sağlanması"
+    ],
+    "short_explanation": "Hıyanet-i Vataniye Kanunu ifadesi TYT yorumlarında genellikle i̇ç isyanlara karşı meclis otoritesinin korunması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "misak",
+      "hiyanet_i",
+      "vataniye",
+      "kanunu",
+      "isyanlara"
+    ]
+  },
+  {
+    "id": 89,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "İstiklal Mahkemeleri",
+    "correct_answer": "Cephe gerisinde hızlı yargı ile düzenin sağlanması",
+    "wrong_answers": [
+      "Karar alma süreçlerinde askerî yetkinin merkezileştirilmesi",
+      "İç isyanlara karşı meclis otoritesinin korunması",
+      "Yürütmenin doğrudan meclis içinden çıkarılması"
+    ],
+    "short_explanation": "İstiklal Mahkemeleri ifadesi TYT yorumlarında genellikle cephe gerisinde hızlı yargı ile düzenin sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "misak",
+      "istiklal",
+      "mahkemeleri",
+      "cephe",
+      "gerisinde"
+    ]
+  },
+  {
+    "id": 90,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "Düzenli ordunun kurulması",
+    "correct_answer": "Dağınık direnişten planlı askeri yapıya geçilmesi",
+    "wrong_answers": [
+      "Karar alma süreçlerinde askerî yetkinin merkezileştirilmesi",
+      "Yürütmenin doğrudan meclis içinden çıkarılması",
+      "Olağanüstü koşullarda güçler birliği esasına dayanılması"
+    ],
+    "short_explanation": "Düzenli ordunun kurulması ifadesi TYT yorumlarında genellikle dağınık direnişten planlı askeri yapıya geçilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "misak",
+      "duzenli",
+      "ordunun",
+      "kurulmasi",
+      "daginik"
+    ]
+  },
+  {
+    "id": 91,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "Tekalif-i Milliye Emirleri",
+    "correct_answer": "Toplum kaynaklarının savaş için seferber edilmesi",
+    "wrong_answers": [
+      "İç isyanlara karşı meclis otoritesinin korunması",
+      "Egemenliğin millete ait olduğunun kurumsallaştırılması",
+      "Dağınık direnişten planlı askeri yapıya geçilmesi"
+    ],
+    "short_explanation": "Tekalif-i Milliye Emirleri ifadesi TYT yorumlarında genellikle toplum kaynaklarının savaş için seferber edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "misak",
+      "tekalif_i",
+      "milliye",
+      "emirleri",
+      "toplum"
+    ]
+  },
+  {
+    "id": 92,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "Başkomutanlık Yasası",
+    "correct_answer": "Karar alma süreçlerinde askerî yetkinin merkezileştirilmesi",
+    "wrong_answers": [
+      "Savunmayı geniş alana yayarak yıpratma stratejisi uygulanması",
+      "Tam ekonomik bağımsızlık hedefinin benimsenmesi",
+      "Cephe gerisinde hızlı yargı ile düzenin sağlanması"
+    ],
+    "short_explanation": "Başkomutanlık Yasası ifadesi TYT yorumlarında genellikle karar alma süreçlerinde askerî yetkinin merkezileştirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "misak",
+      "baskomutanlik",
+      "yasasi",
+      "karar",
+      "alma"
+    ]
+  },
+  {
+    "id": 93,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "Sakarya'da hat savunması anlayışı",
+    "correct_answer": "Savunmayı geniş alana yayarak yıpratma stratejisi uygulanması",
+    "wrong_answers": [
+      "Tam ekonomik bağımsızlık hedefinin benimsenmesi",
+      "İç isyanlara karşı meclis otoritesinin korunması",
+      "Toplum kaynaklarının savaş için seferber edilmesi"
+    ],
+    "short_explanation": "Sakarya'da hat savunması anlayışı ifadesi TYT yorumlarında genellikle savunmayı geniş alana yayarak yıpratma stratejisi uygulanması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "misak",
+      "sakarya_da",
+      "hat",
+      "savunmasi",
+      "anlayisi"
+    ]
+  },
+  {
+    "id": 94,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "Misak-ı Milli'de kapitülasyonların reddi",
+    "correct_answer": "Tam ekonomik bağımsızlık hedefinin benimsenmesi",
+    "wrong_answers": [
+      "Egemenliğin millete ait olduğunun kurumsallaştırılması",
+      "İç isyanlara karşı meclis otoritesinin korunması",
+      "Savunmayı geniş alana yayarak yıpratma stratejisi uygulanması"
+    ],
+    "short_explanation": "Misak-ı Milli'de kapitülasyonların reddi ifadesi TYT yorumlarında genellikle tam ekonomik bağımsızlık hedefinin benimsenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "misak",
+      "misak_i",
+      "milli_de",
+      "kapitulasyonlarin",
+      "reddi"
+    ]
+  },
+  {
+    "id": 95,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "1921 Anayasası",
+    "correct_answer": "Olağanüstü koşullarda güçler birliği esasına dayanılması",
+    "wrong_answers": [
+      "Egemenliğin millete ait olduğunun kurumsallaştırılması",
+      "Toplum kaynaklarının savaş için seferber edilmesi",
+      "İç isyanlara karşı meclis otoritesinin korunması"
+    ],
+    "short_explanation": "1921 Anayasası ifadesi TYT yorumlarında genellikle olağanüstü koşullarda güçler birliği esasına dayanılması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "misak",
+      "1921",
+      "anayasasi",
+      "olaganustu",
+      "kosullarda"
+    ]
+  },
+  {
+    "id": 96,
+    "category": "Misak-ı Milli ve TBMM",
+    "concept_or_stem": "Meclis hükümeti sistemi",
+    "correct_answer": "Yürütmenin doğrudan meclis içinden çıkarılması",
+    "wrong_answers": [
+      "Savunmayı geniş alana yayarak yıpratma stratejisi uygulanması",
+      "Olağanüstü koşullarda güçler birliği esasına dayanılması",
+      "Toplum kaynaklarının savaş için seferber edilmesi"
+    ],
+    "short_explanation": "Meclis hükümeti sistemi ifadesi TYT yorumlarında genellikle yürütmenin doğrudan meclis içinden çıkarılması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "misak",
+      "meclis",
+      "hukumeti",
+      "sistemi",
+      "yurutmenin"
+    ]
+  },
+  {
+    "id": 97,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Doğu Cephesi ve Gümrü Antlaşması",
+    "correct_answer": "TBMM'nin ilk uluslararası siyasi başarısını kazanması",
+    "wrong_answers": [
+      "Düzenli ordunun güven ve meşruiyet kazanması",
+      "İşgale karşı zaman kazandıran yerel direnç oluşturması",
+      "Halk kuvvetlerinin savunmada etkin rol alması"
+    ],
+    "short_explanation": "Doğu Cephesi ve Gümrü Antlaşması ifadesi TYT yorumlarında genellikle tbmm'nin ilk uluslararası siyasi başarısını kazanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kurtulus",
+      "dogu",
+      "cephesi",
+      "gumru",
+      "antlasmasi"
+    ]
+  },
+  {
+    "id": 98,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Güney Cephesi'nde yerel direniş",
+    "correct_answer": "Halk kuvvetlerinin savunmada etkin rol alması",
+    "wrong_answers": [
+      "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması",
+      "Antlaşmanın uygulanamaz hale getirilmesi",
+      "Güney cephesinde çatışmaların büyük ölçüde sona ermesi"
+    ],
+    "short_explanation": "Güney Cephesi'nde yerel direniş ifadesi TYT yorumlarında genellikle halk kuvvetlerinin savunmada etkin rol alması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kurtulus",
+      "guney",
+      "cephesi_nde",
+      "yerel",
+      "direnis"
+    ]
+  },
+  {
+    "id": 99,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "I. ve II. İnönü Zaferleri",
+    "correct_answer": "Düzenli ordunun güven ve meşruiyet kazanması",
+    "wrong_answers": [
+      "İşgale karşı zaman kazandıran yerel direnç oluşturması",
+      "Savunmadan taarruza geçiş sürecinin başlaması",
+      "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması"
+    ],
+    "short_explanation": "I. ve II. İnönü Zaferleri ifadesi TYT yorumlarında genellikle düzenli ordunun güven ve meşruiyet kazanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kurtulus",
+      "inonu",
+      "zaferleri",
+      "duzenli",
+      "ordunun"
+    ]
+  },
+  {
+    "id": 100,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Kütahya-Eskişehir Savaşları",
+    "correct_answer": "Sakarya'nın doğusuna çekilerek kuvvetleri koruma kararı alınması",
+    "wrong_answers": [
+      "Antlaşmanın uygulanamaz hale getirilmesi",
+      "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması",
+      "Güney cephesinde çatışmaların büyük ölçüde sona ermesi"
+    ],
+    "short_explanation": "Kütahya-Eskişehir Savaşları ifadesi TYT yorumlarında genellikle sakarya'nın doğusuna çekilerek kuvvetleri koruma kararı alınması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kurtulus",
+      "kutahya_eskisehir",
+      "savaslari",
+      "sakarya_nin",
+      "dogusuna"
+    ]
+  },
+  {
+    "id": 101,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Sakarya Meydan Muharebesi",
+    "correct_answer": "Savunmadan taarruza geçiş sürecinin başlaması",
+    "wrong_answers": [
+      "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması",
+      "İşgale karşı zaman kazandıran yerel direnç oluşturması",
+      "Halk kuvvetlerinin savunmada etkin rol alması"
+    ],
+    "short_explanation": "Sakarya Meydan Muharebesi ifadesi TYT yorumlarında genellikle savunmadan taarruza geçiş sürecinin başlaması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kurtulus",
+      "sakarya",
+      "meydan",
+      "muharebesi",
+      "savunmadan"
+    ]
+  },
+  {
+    "id": 102,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi",
+    "correct_answer": "İşgal ordusunun Anadolu'dan çıkarılması",
+    "wrong_answers": [
+      "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması",
+      "Sakarya'nın doğusuna çekilerek kuvvetleri koruma kararı alınması",
+      "Antlaşmanın uygulanamaz hale getirilmesi"
+    ],
+    "short_explanation": "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi ifadesi TYT yorumlarında genellikle i̇şgal ordusunun anadolu'dan çıkarılması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kurtulus",
+      "buyuk",
+      "taarruz",
+      "baskomutanlik",
+      "meydan"
+    ]
+  },
+  {
+    "id": 103,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Mudanya Ateşkesi",
+    "correct_answer": "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması",
+    "wrong_answers": [
+      "TBMM'nin ilk uluslararası siyasi başarısını kazanması",
+      "Sakarya'nın doğusuna çekilerek kuvvetleri koruma kararı alınması",
+      "Düzenli ordunun güven ve meşruiyet kazanması"
+    ],
+    "short_explanation": "Mudanya Ateşkesi ifadesi TYT yorumlarında genellikle doğu trakya'nın savaşmadan diplomasi ile geri alınması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kurtulus",
+      "mudanya",
+      "ateskesi",
+      "dogu",
+      "trakya_nin"
+    ]
+  },
+  {
+    "id": 104,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Kuvayı Milliye'nin ilk dönem katkısı",
+    "correct_answer": "İşgale karşı zaman kazandıran yerel direnç oluşturması",
+    "wrong_answers": [
+      "Halk kuvvetlerinin savunmada etkin rol alması",
+      "TBMM'nin ilk uluslararası siyasi başarısını kazanması",
+      "İşgal ordusunun Anadolu'dan çıkarılması"
+    ],
+    "short_explanation": "Kuvayı Milliye'nin ilk dönem katkısı ifadesi TYT yorumlarında genellikle i̇şgale karşı zaman kazandıran yerel direnç oluşturması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kurtulus",
+      "kuvayi",
+      "milliye_nin",
+      "ilk",
+      "donem"
+    ]
+  },
+  {
+    "id": 105,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Sevr'e karşı askeri mücadele",
+    "correct_answer": "Antlaşmanın uygulanamaz hale getirilmesi",
+    "wrong_answers": [
+      "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması",
+      "Savunmadan taarruza geçiş sürecinin başlaması",
+      "İşgale karşı zaman kazandıran yerel direnç oluşturması"
+    ],
+    "short_explanation": "Sevr'e karşı askeri mücadele ifadesi TYT yorumlarında genellikle antlaşmanın uygulanamaz hale getirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "kurtulus",
+      "sevr_e",
+      "karsi",
+      "askeri",
+      "mucadele"
+    ]
+  },
+  {
+    "id": 106,
+    "category": "Kurtuluş Savaşı Cepheleri",
+    "concept_or_stem": "Ankara Antlaşması (1921)",
+    "correct_answer": "Güney cephesinde çatışmaların büyük ölçüde sona ermesi",
+    "wrong_answers": [
+      "İşgal ordusunun Anadolu'dan çıkarılması",
+      "Doğu Trakya'nın savaşmadan diplomasi ile geri alınması",
+      "Antlaşmanın uygulanamaz hale getirilmesi"
+    ],
+    "short_explanation": "Ankara Antlaşması (1921) ifadesi TYT yorumlarında genellikle güney cephesinde çatışmaların büyük ölçüde sona ermesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "kurtulus",
+      "ankara",
+      "antlasmasi",
+      "1921",
+      "guney"
+    ]
+  },
+  {
+    "id": 107,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Lozan'da kapitülasyonların kaldırılması",
+    "correct_answer": "Ekonomik egemenliğin güçlendirilmesi",
+    "wrong_answers": [
+      "Milli mücadelenin uluslararası alanda tescil edilmesi",
+      "Mali mirasın yeni devletler arasında yeniden düzenlenmesi",
+      "İç hukukta birlik ilkesinin pekiştirilmesi"
+    ],
+    "short_explanation": "Lozan'da kapitülasyonların kaldırılması ifadesi TYT yorumlarında genellikle ekonomik egemenliğin güçlendirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "lozan",
+      "lozan_da",
+      "kapitulasyonlarin",
+      "kaldirilmasi",
+      "ekonomik"
+    ]
+  },
+  {
+    "id": 108,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Boğazlar komisyonu düzeni",
+    "correct_answer": "Türkiye egemenliğinin boğazlarda kısmen sınırlanması",
+    "wrong_answers": [
+      "Sorunun sonraki diplomatik görüşmelere bırakılması",
+      "Mali mirasın yeni devletler arasında yeniden düzenlenmesi",
+      "Bazı milli hedeflerin sonraki diplomasiye bırakılması"
+    ],
+    "short_explanation": "Boğazlar komisyonu düzeni ifadesi TYT yorumlarında genellikle türkiye egemenliğinin boğazlarda kısmen sınırlanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "lozan",
+      "bogazlar",
+      "komisyonu",
+      "duzeni",
+      "turkiye"
+    ]
+  },
+  {
+    "id": 109,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Türk-Yunan nüfus mübadelesi",
+    "correct_answer": "Ulus-devlet yapılanmasının hız kazanması",
+    "wrong_answers": [
+      "Bazı milli hedeflerin sonraki diplomasiye bırakılması",
+      "Milli mücadelenin uluslararası alanda tescil edilmesi",
+      "Sorunun sonraki diplomatik görüşmelere bırakılması"
+    ],
+    "short_explanation": "Türk-Yunan nüfus mübadelesi ifadesi TYT yorumlarında genellikle ulus-devlet yapılanmasının hız kazanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "lozan",
+      "turk_yunan",
+      "nufus",
+      "mubadelesi",
+      "ulus_devlet"
+    ]
+  },
+  {
+    "id": 110,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Musul meselesinin ertelenmesi",
+    "correct_answer": "Sorunun sonraki diplomatik görüşmelere bırakılması",
+    "wrong_answers": [
+      "Bazı milli hedeflerin sonraki diplomasiye bırakılması",
+      "Milli mücadelenin uluslararası alanda tescil edilmesi",
+      "İç hukukta birlik ilkesinin pekiştirilmesi"
+    ],
+    "short_explanation": "Musul meselesinin ertelenmesi ifadesi TYT yorumlarında genellikle sorunun sonraki diplomatik görüşmelere bırakılması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "lozan",
+      "musul",
+      "meselesinin",
+      "ertelenmesi",
+      "sorunun"
+    ]
+  },
+  {
+    "id": 111,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Azınlıkların Türk vatandaşı kabul edilmesi",
+    "correct_answer": "İç hukukta birlik ilkesinin pekiştirilmesi",
+    "wrong_answers": [
+      "Sorunun sonraki diplomatik görüşmelere bırakılması",
+      "Ekonomik egemenliğin güçlendirilmesi",
+      "Türkiye egemenliğinin boğazlarda kısmen sınırlanması"
+    ],
+    "short_explanation": "Azınlıkların Türk vatandaşı kabul edilmesi ifadesi TYT yorumlarında genellikle i̇ç hukukta birlik ilkesinin pekiştirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "lozan",
+      "azinliklarin",
+      "turk",
+      "vatandasi",
+      "kabul"
+    ]
+  },
+  {
+    "id": 112,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Osmanlı borçlarının paylaştırılması",
+    "correct_answer": "Mali mirasın yeni devletler arasında yeniden düzenlenmesi",
+    "wrong_answers": [
+      "Ekonomik egemenliğin güçlendirilmesi",
+      "İç hukukta birlik ilkesinin pekiştirilmesi",
+      "Türkiye egemenliğinin boğazlarda kısmen sınırlanması"
+    ],
+    "short_explanation": "Osmanlı borçlarının paylaştırılması ifadesi TYT yorumlarında genellikle mali mirasın yeni devletler arasında yeniden düzenlenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "lozan",
+      "osmanli",
+      "borclarinin",
+      "paylastirilmasi",
+      "mali"
+    ]
+  },
+  {
+    "id": 113,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Lozan'da sınırların tanınması",
+    "correct_answer": "Milli mücadelenin uluslararası alanda tescil edilmesi",
+    "wrong_answers": [
+      "Bazı milli hedeflerin sonraki diplomasiye bırakılması",
+      "Ulus-devlet yapılanmasının hız kazanması",
+      "Türkiye egemenliğinin boğazlarda kısmen sınırlanması"
+    ],
+    "short_explanation": "Lozan'da sınırların tanınması ifadesi TYT yorumlarında genellikle milli mücadelenin uluslararası alanda tescil edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "lozan",
+      "lozan_da",
+      "sinirlarin",
+      "taninmasi",
+      "milli"
+    ]
+  },
+  {
+    "id": 114,
+    "category": "Lozan ve Dış Politika",
+    "concept_or_stem": "Hatay'ın Lozan dışında kalması",
+    "correct_answer": "Bazı milli hedeflerin sonraki diplomasiye bırakılması",
+    "wrong_answers": [
+      "Türkiye egemenliğinin boğazlarda kısmen sınırlanması",
+      "Mali mirasın yeni devletler arasında yeniden düzenlenmesi",
+      "Sorunun sonraki diplomatik görüşmelere bırakılması"
+    ],
+    "short_explanation": "Hatay'ın Lozan dışında kalması ifadesi TYT yorumlarında genellikle bazı milli hedeflerin sonraki diplomasiye bırakılması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "lozan",
+      "hatay_in",
+      "disinda",
+      "kalmasi",
+      "bazi"
+    ]
+  },
+  {
+    "id": 115,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Cumhuriyetçilik ilkesi",
+    "correct_answer": "Siyasal egemenliğin millete ait kabul edilmesi",
+    "wrong_answers": [
+      "Kalkınmada kamu ve özel girişimin birlikte yürütülmesi",
+      "Farklı hukuk sistemlerinin tek çatı altında toplanması",
+      "Modernleşmenin birden fazla alanda eş zamanlı yürütülmesi"
+    ],
+    "short_explanation": "Cumhuriyetçilik ilkesi ifadesi TYT yorumlarında genellikle siyasal egemenliğin millete ait kabul edilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "ataturk",
+      "cumhuriyetcilik",
+      "ilkesi",
+      "siyasal",
+      "egemenligin"
+    ]
+  },
+  {
+    "id": 116,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Milliyetçilik ilkesi",
+    "correct_answer": "Ortak vatandaşlık bilinciyle ulusal birliğin güçlendirilmesi",
+    "wrong_answers": [
+      "Özel sektörün yetersiz kaldığı alanlarda kamu yatırımı yapılması",
+      "Çağdaşlaşma doğrultusunda sürekli yenilenmeyi savunması",
+      "Kanun önünde eşitlik ve imtiyazsız toplum anlayışı"
+    ],
+    "short_explanation": "Milliyetçilik ilkesi ifadesi TYT yorumlarında genellikle ortak vatandaşlık bilinciyle ulusal birliğin güçlendirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "ataturk",
+      "milliyetcilik",
+      "ilkesi",
+      "ortak",
+      "vatandaslik"
+    ]
+  },
+  {
+    "id": 117,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Halkçılık ilkesi",
+    "correct_answer": "Kanun önünde eşitlik ve imtiyazsız toplum anlayışı",
+    "wrong_answers": [
+      "Siyasal egemenliğin millete ait kabul edilmesi",
+      "Özel sektörün yetersiz kaldığı alanlarda kamu yatırımı yapılması",
+      "Çağdaşlaşma doğrultusunda sürekli yenilenmeyi savunması"
+    ],
+    "short_explanation": "Halkçılık ilkesi ifadesi TYT yorumlarında genellikle kanun önünde eşitlik ve imtiyazsız toplum anlayışı sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "ataturk",
+      "halkcilik",
+      "ilkesi",
+      "kanun",
+      "onunde"
+    ]
+  },
+  {
+    "id": 118,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Devletçilik ilkesi",
+    "correct_answer": "Kalkınmada kamu ve özel girişimin birlikte yürütülmesi",
+    "wrong_answers": [
+      "Yönetimde katılımın toplum tabanına yayılması",
+      "Modernleşmenin birden fazla alanda eş zamanlı yürütülmesi",
+      "Ortak vatandaşlık bilinciyle ulusal birliğin güçlendirilmesi"
+    ],
+    "short_explanation": "Devletçilik ilkesi ifadesi TYT yorumlarında genellikle kalkınmada kamu ve özel girişimin birlikte yürütülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "ataturk",
+      "devletcilik",
+      "ilkesi",
+      "kalkinmada",
+      "kamu"
+    ]
+  },
+  {
+    "id": 119,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Laiklik ilkesi",
+    "correct_answer": "Din ve devlet işlerinin kurumsal olarak ayrılması",
+    "wrong_answers": [
+      "Ortak vatandaşlık bilinciyle ulusal birliğin güçlendirilmesi",
+      "Kanun önünde eşitlik ve imtiyazsız toplum anlayışı",
+      "Farklı hukuk sistemlerinin tek çatı altında toplanması"
+    ],
+    "short_explanation": "Laiklik ilkesi ifadesi TYT yorumlarında genellikle din ve devlet işlerinin kurumsal olarak ayrılması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "ataturk",
+      "laiklik",
+      "ilkesi",
+      "devlet",
+      "islerinin"
+    ]
+  },
+  {
+    "id": 120,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "İnkılapçılık ilkesi",
+    "correct_answer": "Çağdaşlaşma doğrultusunda sürekli yenilenmeyi savunması",
+    "wrong_answers": [
+      "Kanun önünde eşitlik ve imtiyazsız toplum anlayışı",
+      "Ortak vatandaşlık bilinciyle ulusal birliğin güçlendirilmesi",
+      "Yönetimde katılımın toplum tabanına yayılması"
+    ],
+    "short_explanation": "İnkılapçılık ilkesi ifadesi TYT yorumlarında genellikle çağdaşlaşma doğrultusunda sürekli yenilenmeyi savunması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "ataturk",
+      "inkilapcilik",
+      "ilkesi",
+      "cagdaslasma",
+      "dogrultusunda"
+    ]
+  },
+  {
+    "id": 121,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "İlkelerin bütüncül yapısı",
+    "correct_answer": "Modernleşmenin birden fazla alanda eş zamanlı yürütülmesi",
+    "wrong_answers": [
+      "Ortak vatandaşlık bilinciyle ulusal birliğin güçlendirilmesi",
+      "Yönetimde katılımın toplum tabanına yayılması",
+      "Din ve devlet işlerinin kurumsal olarak ayrılması"
+    ],
+    "short_explanation": "İlkelerin bütüncül yapısı ifadesi TYT yorumlarında genellikle modernleşmenin birden fazla alanda eş zamanlı yürütülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "ataturk",
+      "ilkelerin",
+      "butuncul",
+      "yapisi",
+      "modernlesmenin"
+    ]
+  },
+  {
+    "id": 122,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Cumhuriyetçilik ve halkçılık ilişkisi",
+    "correct_answer": "Yönetimde katılımın toplum tabanına yayılması",
+    "wrong_answers": [
+      "Ortak vatandaşlık bilinciyle ulusal birliğin güçlendirilmesi",
+      "Özel sektörün yetersiz kaldığı alanlarda kamu yatırımı yapılması",
+      "Çağdaşlaşma doğrultusunda sürekli yenilenmeyi savunması"
+    ],
+    "short_explanation": "Cumhuriyetçilik ve halkçılık ilişkisi ifadesi TYT yorumlarında genellikle yönetimde katılımın toplum tabanına yayılması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "ataturk",
+      "cumhuriyetcilik",
+      "halkcilik",
+      "iliskisi",
+      "yonetimde"
+    ]
+  },
+  {
+    "id": 123,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Laiklik ve hukuk birliği bağlantısı",
+    "correct_answer": "Farklı hukuk sistemlerinin tek çatı altında toplanması",
+    "wrong_answers": [
+      "Modernleşmenin birden fazla alanda eş zamanlı yürütülmesi",
+      "Din ve devlet işlerinin kurumsal olarak ayrılması",
+      "Kanun önünde eşitlik ve imtiyazsız toplum anlayışı"
+    ],
+    "short_explanation": "Laiklik ve hukuk birliği bağlantısı ifadesi TYT yorumlarında genellikle farklı hukuk sistemlerinin tek çatı altında toplanması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "ataturk",
+      "laiklik",
+      "hukuk",
+      "birligi",
+      "baglantisi"
+    ]
+  },
+  {
+    "id": 124,
+    "category": "Atatürk İlkeleri",
+    "concept_or_stem": "Devletçilik uygulamaları",
+    "correct_answer": "Özel sektörün yetersiz kaldığı alanlarda kamu yatırımı yapılması",
+    "wrong_answers": [
+      "Kanun önünde eşitlik ve imtiyazsız toplum anlayışı",
+      "Siyasal egemenliğin millete ait kabul edilmesi",
+      "Yönetimde katılımın toplum tabanına yayılması"
+    ],
+    "short_explanation": "Devletçilik uygulamaları ifadesi TYT yorumlarında genellikle özel sektörün yetersiz kaldığı alanlarda kamu yatırımı yapılması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "ataturk",
+      "devletcilik",
+      "uygulamalari",
+      "ozel",
+      "sektorun"
+    ]
+  },
+  {
+    "id": 125,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Saltanatın kaldırılması",
+    "correct_answer": "Siyasal meşruiyetin hanedandan millete devredilmesi",
+    "wrong_answers": [
+      "Nüfus ve resmi işlemlerde kimlik düzeninin sağlanması",
+      "Dini kurumların devlet yönetimindeki etkisinin azaltılması",
+      "Kamusal yaşamda modern görünüm birliğinin hedeflenmesi"
+    ],
+    "short_explanation": "Saltanatın kaldırılması ifadesi TYT yorumlarında genellikle siyasal meşruiyetin hanedandan millete devredilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "inkilaplar",
+      "saltanatin",
+      "kaldirilmasi",
+      "siyasal",
+      "mesruiyetin"
+    ]
+  },
+  {
+    "id": 126,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Halifeliğin kaldırılması",
+    "correct_answer": "Laik devlet düzeninin güçlendirilmesi",
+    "wrong_answers": [
+      "Temsilde cinsiyet eşitliğinin genişletilmesi",
+      "Eğitimde birlik ve merkezi programın sağlanması",
+      "Aile ve miras hukukunda eşitlikçi düzen kurulması"
+    ],
+    "short_explanation": "Halifeliğin kaldırılması ifadesi TYT yorumlarında genellikle laik devlet düzeninin güçlendirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "inkilaplar",
+      "halifeligin",
+      "kaldirilmasi",
+      "laik",
+      "devlet"
+    ]
+  },
+  {
+    "id": 127,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Tevhid-i Tedrisat Kanunu",
+    "correct_answer": "Eğitimde birlik ve merkezi programın sağlanması",
+    "wrong_answers": [
+      "Siyasal meşruiyetin hanedandan millete devredilmesi",
+      "Laik devlet düzeninin güçlendirilmesi",
+      "Kamusal yaşamda modern görünüm birliğinin hedeflenmesi"
+    ],
+    "short_explanation": "Tevhid-i Tedrisat Kanunu ifadesi TYT yorumlarında genellikle eğitimde birlik ve merkezi programın sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "inkilaplar",
+      "tevhid_i",
+      "tedrisat",
+      "kanunu",
+      "egitimde"
+    ]
+  },
+  {
+    "id": 128,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Şeriye ve Evkaf Vekaletinin kaldırılması",
+    "correct_answer": "Dini kurumların devlet yönetimindeki etkisinin azaltılması",
+    "wrong_answers": [
+      "Eğitimde birlik ve merkezi programın sağlanması",
+      "Okuryazarlığın artırılması ve iletişimin kolaylaştırılması",
+      "Siyasal meşruiyetin hanedandan millete devredilmesi"
+    ],
+    "short_explanation": "Şeriye ve Evkaf Vekaletinin kaldırılması ifadesi TYT yorumlarında genellikle dini kurumların devlet yönetimindeki etkisinin azaltılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "inkilaplar",
+      "seriye",
+      "evkaf",
+      "vekaletinin",
+      "kaldirilmasi"
+    ]
+  },
+  {
+    "id": 129,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Türk Medeni Kanunu",
+    "correct_answer": "Aile ve miras hukukunda eşitlikçi düzen kurulması",
+    "wrong_answers": [
+      "Laik devlet düzeninin güçlendirilmesi",
+      "Temsilde cinsiyet eşitliğinin genişletilmesi",
+      "Eğitimde birlik ve merkezi programın sağlanması"
+    ],
+    "short_explanation": "Türk Medeni Kanunu ifadesi TYT yorumlarında genellikle aile ve miras hukukunda eşitlikçi düzen kurulması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "inkilaplar",
+      "turk",
+      "medeni",
+      "kanunu",
+      "aile"
+    ]
+  },
+  {
+    "id": 130,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Harf İnkılabı",
+    "correct_answer": "Okuryazarlığın artırılması ve iletişimin kolaylaştırılması",
+    "wrong_answers": [
+      "Dini kurumların devlet yönetimindeki etkisinin azaltılması",
+      "Uluslararası sistemle uyumun artırılması",
+      "Temsilde cinsiyet eşitliğinin genişletilmesi"
+    ],
+    "short_explanation": "Harf İnkılabı ifadesi TYT yorumlarında genellikle okuryazarlığın artırılması ve iletişimin kolaylaştırılması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "inkilaplar",
+      "harf",
+      "inkilabi",
+      "okuryazarligin",
+      "artirilmasi"
+    ]
+  },
+  {
+    "id": 131,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Kılık-kıyafet düzenlemeleri",
+    "correct_answer": "Kamusal yaşamda modern görünüm birliğinin hedeflenmesi",
+    "wrong_answers": [
+      "Aile ve miras hukukunda eşitlikçi düzen kurulması",
+      "Uluslararası sistemle uyumun artırılması",
+      "Eğitimde birlik ve merkezi programın sağlanması"
+    ],
+    "short_explanation": "Kılık-kıyafet düzenlemeleri ifadesi TYT yorumlarında genellikle kamusal yaşamda modern görünüm birliğinin hedeflenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "inkilaplar",
+      "kilik_kiyafet",
+      "duzenlemeleri",
+      "kamusal",
+      "yasamda"
+    ]
+  },
+  {
+    "id": 132,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Takvim, saat ve ölçü değişiklikleri",
+    "correct_answer": "Uluslararası sistemle uyumun artırılması",
+    "wrong_answers": [
+      "Temsilde cinsiyet eşitliğinin genişletilmesi",
+      "Siyasal meşruiyetin hanedandan millete devredilmesi",
+      "Aile ve miras hukukunda eşitlikçi düzen kurulması"
+    ],
+    "short_explanation": "Takvim, saat ve ölçü değişiklikleri ifadesi TYT yorumlarında genellikle uluslararası sistemle uyumun artırılması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "inkilaplar",
+      "takvim",
+      "saat",
+      "olcu",
+      "degisiklikleri"
+    ]
+  },
+  {
+    "id": 133,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Soyadı Kanunu",
+    "correct_answer": "Nüfus ve resmi işlemlerde kimlik düzeninin sağlanması",
+    "wrong_answers": [
+      "Laik devlet düzeninin güçlendirilmesi",
+      "Aile ve miras hukukunda eşitlikçi düzen kurulması",
+      "Uluslararası sistemle uyumun artırılması"
+    ],
+    "short_explanation": "Soyadı Kanunu ifadesi TYT yorumlarında genellikle nüfus ve resmi işlemlerde kimlik düzeninin sağlanması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "inkilaplar",
+      "soyadi",
+      "kanunu",
+      "nufus",
+      "resmi"
+    ]
+  },
+  {
+    "id": 134,
+    "category": "İnkılaplar",
+    "concept_or_stem": "Kadınlara siyasi hakların verilmesi",
+    "correct_answer": "Temsilde cinsiyet eşitliğinin genişletilmesi",
+    "wrong_answers": [
+      "Kamusal yaşamda modern görünüm birliğinin hedeflenmesi",
+      "Eğitimde birlik ve merkezi programın sağlanması",
+      "Uluslararası sistemle uyumun artırılması"
+    ],
+    "short_explanation": "Kadınlara siyasi hakların verilmesi ifadesi TYT yorumlarında genellikle temsilde cinsiyet eşitliğinin genişletilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "inkilaplar",
+      "kadinlara",
+      "siyasi",
+      "haklarin",
+      "verilmesi"
+    ]
+  },
+  {
+    "id": 135,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "Terakkiperver Cumhuriyet Fırkası",
+    "correct_answer": "Çok partili yaşama geçişte ilk muhalefet denemesinin yapılması",
+    "wrong_answers": [
+      "Kırsal eğitim ve yerel kalkınma hedefinin desteklenmesi",
+      "Ekonomide devletin yönlendirici rolünün artması",
+      "Şehirlerde yeni sosyal uyum sorunlarının ortaya çıkması"
+    ],
+    "short_explanation": "Terakkiperver Cumhuriyet Fırkası ifadesi TYT yorumlarında genellikle çok partili yaşama geçişte ilk muhalefet denemesinin yapılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "cok",
+      "terakkiperver",
+      "cumhuriyet",
+      "firkasi",
+      "partili"
+    ]
+  },
+  {
+    "id": 136,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "Serbest Cumhuriyet Fırkası",
+    "correct_answer": "Kontrollü muhalefet yoluyla demokratik tecrübe kazanılması",
+    "wrong_answers": [
+      "Ekonomide devletin yönlendirici rolünün artması",
+      "Tarımda makineleşmenin ve dış kaynak kullanımının artması",
+      "Çok partili rekabet döneminin fiilen başlaması"
+    ],
+    "short_explanation": "Serbest Cumhuriyet Fırkası ifadesi TYT yorumlarında genellikle kontrollü muhalefet yoluyla demokratik tecrübe kazanılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "cok",
+      "serbest",
+      "cumhuriyet",
+      "firkasi",
+      "kontrollu"
+    ]
+  },
+  {
+    "id": 137,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "1946 seçimleri",
+    "correct_answer": "Çok partili rekabet döneminin fiilen başlaması",
+    "wrong_answers": [
+      "Ekonomide devletin yönlendirici rolünün artması",
+      "Çok partili yaşama geçişte ilk muhalefet denemesinin yapılması",
+      "İktidarın seçim yoluyla barışçıl biçimde el değiştirmesi"
+    ],
+    "short_explanation": "1946 seçimleri ifadesi TYT yorumlarında genellikle çok partili rekabet döneminin fiilen başlaması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "cok",
+      "1946",
+      "secimleri",
+      "partili",
+      "rekabet"
+    ]
+  },
+  {
+    "id": 138,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "1950 genel seçimleri",
+    "correct_answer": "İktidarın seçim yoluyla barışçıl biçimde el değiştirmesi",
+    "wrong_answers": [
+      "Ekonomide devletin yönlendirici rolünün artması",
+      "Kırsal eğitim ve yerel kalkınma hedefinin desteklenmesi",
+      "Çok partili rekabet döneminin fiilen başlaması"
+    ],
+    "short_explanation": "1950 genel seçimleri ifadesi TYT yorumlarında genellikle i̇ktidarın seçim yoluyla barışçıl biçimde el değiştirmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "cok",
+      "1950",
+      "genel",
+      "secimleri",
+      "iktidarin"
+    ]
+  },
+  {
+    "id": 139,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "Marshall yardımları",
+    "correct_answer": "Tarımda makineleşmenin ve dış kaynak kullanımının artması",
+    "wrong_answers": [
+      "Çok partili yaşama geçişte ilk muhalefet denemesinin yapılması",
+      "Çok partili rekabet döneminin fiilen başlaması",
+      "Şehirlerde yeni sosyal uyum sorunlarının ortaya çıkması"
+    ],
+    "short_explanation": "Marshall yardımları ifadesi TYT yorumlarında genellikle tarımda makineleşmenin ve dış kaynak kullanımının artması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "cok",
+      "marshall",
+      "yardimlari",
+      "tarimda",
+      "makinelesmenin"
+    ]
+  },
+  {
+    "id": 140,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "Köy Enstitüleri",
+    "correct_answer": "Kırsal eğitim ve yerel kalkınma hedefinin desteklenmesi",
+    "wrong_answers": [
+      "Ekonomide devletin yönlendirici rolünün artması",
+      "Tarımda makineleşmenin ve dış kaynak kullanımının artması",
+      "Kontrollü muhalefet yoluyla demokratik tecrübe kazanılması"
+    ],
+    "short_explanation": "Köy Enstitüleri ifadesi TYT yorumlarında genellikle kırsal eğitim ve yerel kalkınma hedefinin desteklenmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "cok",
+      "koy",
+      "enstituleri",
+      "kirsal",
+      "egitim"
+    ]
+  },
+  {
+    "id": 141,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "Planlı kalkınma dönemine geçiş",
+    "correct_answer": "Ekonomide devletin yönlendirici rolünün artması",
+    "wrong_answers": [
+      "Şehirlerde yeni sosyal uyum sorunlarının ortaya çıkması",
+      "Kontrollü muhalefet yoluyla demokratik tecrübe kazanılması",
+      "Kırsal eğitim ve yerel kalkınma hedefinin desteklenmesi"
+    ],
+    "short_explanation": "Planlı kalkınma dönemine geçiş ifadesi TYT yorumlarında genellikle ekonomide devletin yönlendirici rolünün artması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "cok",
+      "planli",
+      "kalkinma",
+      "donemine",
+      "gecis"
+    ]
+  },
+  {
+    "id": 142,
+    "category": "Çok Partili Hayat ve Modernleşme",
+    "concept_or_stem": "İç göç ve kentleşme",
+    "correct_answer": "Şehirlerde yeni sosyal uyum sorunlarının ortaya çıkması",
+    "wrong_answers": [
+      "Tarımda makineleşmenin ve dış kaynak kullanımının artması",
+      "Kontrollü muhalefet yoluyla demokratik tecrübe kazanılması",
+      "Çok partili yaşama geçişte ilk muhalefet denemesinin yapılması"
+    ],
+    "short_explanation": "İç göç ve kentleşme ifadesi TYT yorumlarında genellikle şehirlerde yeni sosyal uyum sorunlarının ortaya çıkması sonucunu/amacını düşündürür.",
+    "difficulty": "hard",
+    "tags": [
+      "cok",
+      "goc",
+      "kentlesme",
+      "sehirlerde",
+      "yeni"
+    ]
+  },
+  {
+    "id": 143,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "Erzurum Kongresi'nin Sivas'tan önce toplanması",
+    "correct_answer": "Bölgesel direniş kararlarının ulusal kararlara zemin hazırlaması",
+    "wrong_answers": [
+      "Siyasi meşruiyet merkezinin Anadolu'ya taşınması",
+      "Askeri sonucun diplomatik anlaşmayla kalıcılaştırılması",
+      "Reformun topluma uygulanabilirliğinin güçlendirilmesi"
+    ],
+    "short_explanation": "Erzurum Kongresi'nin Sivas'tan önce toplanması ifadesi TYT yorumlarında genellikle bölgesel direniş kararlarının ulusal kararlara zemin hazırlaması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kronoloji",
+      "erzurum",
+      "kongresi_nin",
+      "sivas_tan",
+      "once"
+    ]
+  },
+  {
+    "id": 144,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "Saltanatın kaldırılmasından sonra Cumhuriyetin ilan edilmesi",
+    "correct_answer": "Yönetim meşruiyetinin aşamalı olarak dönüştürülmesi",
+    "wrong_answers": [
+      "Eşitlik vurgusunun kapsamının genişletilmesi",
+      "Askeri başarının diplomatik tanınırlığı artırması",
+      "Mücadelenin daha planlı ve merkezi hale getirilmesi"
+    ],
+    "short_explanation": "Saltanatın kaldırılmasından sonra Cumhuriyetin ilan edilmesi ifadesi TYT yorumlarında genellikle yönetim meşruiyetinin aşamalı olarak dönüştürülmesi sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kronoloji",
+      "saltanatin",
+      "kaldirilmasindan",
+      "sonra",
+      "cumhuriyetin"
+    ]
+  },
+  {
+    "id": 145,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "I. İnönü Zaferi sonrası Londra Konferansı daveti",
+    "correct_answer": "Askeri başarının diplomatik tanınırlığı artırması",
+    "wrong_answers": [
+      "Eşitlik vurgusunun kapsamının genişletilmesi",
+      "Yönetim meşruiyetinin aşamalı olarak dönüştürülmesi",
+      "Mücadelenin daha planlı ve merkezi hale getirilmesi"
+    ],
+    "short_explanation": "I. İnönü Zaferi sonrası Londra Konferansı daveti ifadesi TYT yorumlarında genellikle askeri başarının diplomatik tanınırlığı artırması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kronoloji",
+      "inonu",
+      "zaferi",
+      "sonrasi",
+      "londra"
+    ]
+  },
+  {
+    "id": 146,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "Mudanya Ateşkesi'nden sonra Lozan görüşmelerine geçilmesi",
+    "correct_answer": "Askeri sonucun diplomatik anlaşmayla kalıcılaştırılması",
+    "wrong_answers": [
+      "Siyasi meşruiyet merkezinin Anadolu'ya taşınması",
+      "Eşitlik vurgusunun kapsamının genişletilmesi",
+      "Bölgesel direniş kararlarının ulusal kararlara zemin hazırlaması"
+    ],
+    "short_explanation": "Mudanya Ateşkesi'nden sonra Lozan görüşmelerine geçilmesi ifadesi TYT yorumlarında genellikle askeri sonucun diplomatik anlaşmayla kalıcılaştırılması sonucunu/amacını düşündürür.",
+    "difficulty": "easy",
+    "tags": [
+      "kronoloji",
+      "mudanya",
+      "ateskesi_nden",
+      "sonra",
+      "lozan"
+    ]
+  },
+  {
+    "id": 147,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "Tanzimat sonrasında Islahat Fermanı'nın ilan edilmesi",
+    "correct_answer": "Eşitlik vurgusunun kapsamının genişletilmesi",
+    "wrong_answers": [
+      "Mücadelenin daha planlı ve merkezi hale getirilmesi",
+      "Askeri sonucun diplomatik anlaşmayla kalıcılaştırılması",
+      "Reformun topluma uygulanabilirliğinin güçlendirilmesi"
+    ],
+    "short_explanation": "Tanzimat sonrasında Islahat Fermanı'nın ilan edilmesi ifadesi TYT yorumlarında genellikle eşitlik vurgusunun kapsamının genişletilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kronoloji",
+      "tanzimat",
+      "sonrasinda",
+      "islahat",
+      "fermani_nin"
+    ]
+  },
+  {
+    "id": 148,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "İstanbul'un işgali sonrası TBMM'nin açılması",
+    "correct_answer": "Siyasi meşruiyet merkezinin Anadolu'ya taşınması",
+    "wrong_answers": [
+      "Yönetim meşruiyetinin aşamalı olarak dönüştürülmesi",
+      "Eşitlik vurgusunun kapsamının genişletilmesi",
+      "Reformun topluma uygulanabilirliğinin güçlendirilmesi"
+    ],
+    "short_explanation": "İstanbul'un işgali sonrası TBMM'nin açılması ifadesi TYT yorumlarında genellikle siyasi meşruiyet merkezinin anadolu'ya taşınması sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kronoloji",
+      "istanbul_un",
+      "isgali",
+      "sonrasi",
+      "tbmm_nin"
+    ]
+  },
+  {
+    "id": 149,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "Harf İnkılabı'nın ardından Millet Mekteplerinin açılması",
+    "correct_answer": "Reformun topluma uygulanabilirliğinin güçlendirilmesi",
+    "wrong_answers": [
+      "Yönetim meşruiyetinin aşamalı olarak dönüştürülmesi",
+      "Eşitlik vurgusunun kapsamının genişletilmesi",
+      "Mücadelenin daha planlı ve merkezi hale getirilmesi"
+    ],
+    "short_explanation": "Harf İnkılabı'nın ardından Millet Mekteplerinin açılması ifadesi TYT yorumlarında genellikle reformun topluma uygulanabilirliğinin güçlendirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kronoloji",
+      "harf",
+      "inkilabi_nin",
+      "ardindan",
+      "millet"
+    ]
+  },
+  {
+    "id": 150,
+    "category": "Kronoloji ve Tarihsel Akıl Yürütme",
+    "concept_or_stem": "Kuvayı Milliye'den düzenli orduya geçiş",
+    "correct_answer": "Mücadelenin daha planlı ve merkezi hale getirilmesi",
+    "wrong_answers": [
+      "Askeri sonucun diplomatik anlaşmayla kalıcılaştırılması",
+      "Reformun topluma uygulanabilirliğinin güçlendirilmesi",
+      "Bölgesel direniş kararlarının ulusal kararlara zemin hazırlaması"
+    ],
+    "short_explanation": "Kuvayı Milliye'den düzenli orduya geçiş ifadesi TYT yorumlarında genellikle mücadelenin daha planlı ve merkezi hale getirilmesi sonucunu/amacını düşündürür.",
+    "difficulty": "medium",
+    "tags": [
+      "kronoloji",
+      "kuvayi",
+      "milliye_den",
+      "duzenli",
+      "orduya"
+    ]
+  }
+]

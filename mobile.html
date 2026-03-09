@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Kim, Neyi, Neden Dedi? (Mobil)</title>
+    <style>
+      /* Kritik fallback: harici CSS yüklenmezse arayüz yine kullanılabilir kalsın. */
+      :root {
+        --bg: #071326;
+        --bg2: #0b2140;
+        --line: #2b4263;
+        --ink: #eef4ff;
+        --ink-dim: #a9bcda;
+        --card: #f1f5fb;
+        --ink-dark: #1b2535;
+      }
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        font-family: "Trebuchet MS", "Avenir Next", "Segoe UI", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(60vw 55vh at 95% 5%, rgba(44, 138, 240, 0.22), transparent 60%),
+          linear-gradient(150deg, var(--bg), var(--bg2));
+      }
+      .app-shell {
+        padding: 10px;
+      }
+      .screen {
+        display: none;
+      }
+      .screen.active {
+        display: block;
+      }
+      .panel {
+        background: rgba(13, 29, 53, 0.94);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 12px;
+      }
+      .top-strip {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+      .title-wrap h1 {
+        margin: 0;
+        font-size: clamp(24px, 7vw, 34px);
+      }
+      .title-wrap p,
+      .muted {
+        color: var(--ink-dim);
+      }
+      .mode-grid,
+      .options-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .mode-card,
+      .option-btn,
+      .ghost,
+      .cta,
+      .pill {
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 10px;
+        color: #fff;
+        background: #3f5d89;
+        min-height: 42px;
+        padding: 8px 10px;
+        font: inherit;
+      }
+      .mode-card.classic {
+        background: #2475c7;
+      }
+      .mode-card.rapid {
+        background: #1e9189;
+      }
+      .mode-card.flash {
+        background: #428b4b;
+      }
+      .question-panel {
+        background: var(--card);
+        color: var(--ink-dark);
+        margin-top: 10px;
+      }
+      #question-stem {
+        margin: 8px 0 0;
+        font-size: 28px;
+      }
+      .feedback-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.64);
+        display: grid;
+        place-items: center;
+        padding: 10px;
+      }
+      .feedback-overlay.hidden {
+        display: none;
+      }
+      .feedback-card {
+        width: 100%;
+        max-width: 540px;
+        background: #f4f7fb;
+        color: #1b2535;
+        border-radius: 14px;
+        padding: 10px;
+      }
+    </style>
+    <link rel="stylesheet" href="mobile.css?v=20260307" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="top-strip">
+        <div class="title-wrap">
+          <h1>Kim, Neyi, Neden Dedi?</h1>
+          <p>TYT Tarih - Mobil</p>
+        </div>
+        <div class="top-actions">
+          <button class="ghost" data-action="open-howto">Nasıl?</button>
+          <button class="ghost" data-action="open-settings">Ayarlar</button>
+        </div>
+      </header>
+
+      <section id="screen-start" class="screen active">
+        <div class="panel hero-panel">
+          <h2>Mod Seç</h2>
+          <p class="muted">Telefon için optimize edilmiş hızlı TYT tarih pratiği.</p>
+          <div class="mode-grid">
+            <button class="mode-card classic" data-action="start-classic">
+              <span class="mode-title">Klasik Test</span>
+              <span class="mode-desc">Soru başı süre</span>
+            </button>
+            <button class="mode-card rapid" data-action="start-rapid">
+              <span class="mode-title">Hızlı Tur</span>
+              <span class="mode-desc">60 saniye</span>
+            </button>
+            <button class="mode-card flash" data-action="start-flash-study">
+              <span class="mode-title">Kart Eşleştirme</span>
+              <span class="mode-desc">Ön izleme + eşleştirme</span>
+            </button>
+          </div>
+          <div id="load-status" class="status">Soru bankası yükleniyor...</div>
+        </div>
+      </section>
+
+      <section id="screen-settings" class="screen">
+        <div class="panel settings-wrap">
+          <h2>Ayarlar</h2>
+          <div class="settings-grid">
+            <div class="settings-box">
+              <h3>Genel</h3>
+              <div class="row">
+                <span>Ses</span>
+                <button class="pill" data-action="toggle-sound" id="setting-sound">Açık</button>
+              </div>
+              <div class="row">
+                <span>Süreler</span>
+                <button class="pill" data-action="toggle-timer" id="setting-timer">Açık</button>
+              </div>
+              <div class="row">
+                <span>Zorluk</span>
+                <button class="pill" data-action="cycle-difficulty" id="setting-difficulty">Tümü</button>
+              </div>
+              <div class="row">
+                <span>Tam Ekran</span>
+                <button class="pill" data-action="toggle-fullscreen" id="setting-fullscreen">Kapalı</button>
+              </div>
+            </div>
+
+            <div class="settings-box">
+              <h3>Mod Ayarları</h3>
+              <div class="stepper-row">
+                <span>Klasik Soru Sayısı</span>
+                <div class="stepper">
+                  <button data-action="question-count-minus">-</button>
+                  <strong id="setting-question-count">10</strong>
+                  <button data-action="question-count-plus">+</button>
+                </div>
+              </div>
+              <div class="stepper-row">
+                <span>Klasik Soru Süresi</span>
+                <div class="stepper">
+                  <button data-action="question-time-minus">-</button>
+                  <strong id="setting-question-time">10</strong>
+                  <button data-action="question-time-plus">+</button>
+                </div>
+              </div>
+              <p class="muted small">Hızlı Tur: 60 sn sabit</p>
+              <p class="muted small">Kart Eşleştirme: 60 sn ön izleme</p>
+            </div>
+          </div>
+          <div class="footer-actions">
+            <button class="ghost" data-action="back-home">Ana Menü</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-howto" class="screen">
+        <div class="panel howto-wrap">
+          <h2>Nasıl Oynanır?</h2>
+          <ol>
+            <li>Kavramı oku.</li>
+            <li>4 seçenekten doğru yorumu seç.</li>
+            <li>Doğru +10, yanlış -3, süre dolarsa 0.</li>
+            <li>3 doğru seri: +10 bonus.</li>
+          </ol>
+          <div class="footer-actions">
+            <button class="ghost" data-action="back-home">Ana Menü</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-game" class="screen">
+        <div class="game-head">
+          <h2 id="game-mode-title">Klasik Test</h2>
+          <div class="metrics">
+            <span id="metric-score">Puan: 0</span>
+            <span id="metric-timer">Süre: 10</span>
+            <span id="metric-progress">İlerleme: 1/10</span>
+          </div>
+        </div>
+
+        <div class="panel question-panel">
+          <p class="question-label">Kavram / Soru</p>
+          <h3 id="question-stem">-</h3>
+        </div>
+
+        <div id="options-grid" class="options-grid">
+          <button class="option-btn" data-option-index="0"></button>
+          <button class="option-btn" data-option-index="1"></button>
+          <button class="option-btn" data-option-index="2"></button>
+          <button class="option-btn" data-option-index="3"></button>
+        </div>
+
+        <div class="footer-actions fixed-right">
+          <button class="ghost" data-action="back-home">Menü</button>
+        </div>
+
+        <div id="feedback-overlay" class="feedback-overlay hidden">
+          <div class="feedback-card">
+            <div class="feedback-top">
+              <h3 id="feedback-title">Doğru</h3>
+              <strong id="feedback-points">+10</strong>
+            </div>
+            <p id="feedback-selected"></p>
+            <p id="feedback-correct"></p>
+            <p id="feedback-analysis"></p>
+            <p id="feedback-meta" class="muted"></p>
+            <div class="feedback-bottom">
+              <span id="feedback-countdown" class="muted"></span>
+              <button id="feedback-continue" class="cta" data-action="continue-feedback">Devam</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-flash-study" class="screen">
+        <div class="panel">
+          <h2>Kart Çalışma Turu</h2>
+          <p class="muted">Kavramları gözden geçir.</p>
+          <div id="flash-study-list" class="flash-study-list"></div>
+          <div class="footer-actions spread">
+            <button class="ghost" data-action="back-home">Menü</button>
+            <button class="cta" data-action="start-flash-match">Başla</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="screen-flash-match" class="screen">
+        <div class="game-head">
+          <h2>Kart Eşleştirme</h2>
+          <div class="metrics">
+            <span id="flash-score">Puan: 0</span>
+            <span id="flash-timer">Ön İzleme: 60</span>
+            <span id="flash-progress">İlerleme: 0/8</span>
+          </div>
+        </div>
+
+        <div id="flash-grid" class="flash-grid"></div>
+        <p id="flash-helper" class="muted">Kartlar açık: eşleri ezberle.</p>
+
+        <div class="footer-actions fixed-right">
+          <button class="ghost" data-action="back-home">Menü</button>
+        </div>
+      </section>
+
+      <section id="screen-result" class="screen">
+        <div class="panel result-wrap">
+          <h2>Sonuç</h2>
+          <div class="result-grid">
+            <div>
+              <p id="result-score"></p>
+              <p id="result-correct"></p>
+              <p id="result-wrong"></p>
+              <p id="result-timeout"></p>
+              <p id="result-bonus"></p>
+            </div>
+            <div>
+              <h3>Yanlış Kavramlar</h3>
+              <ul id="result-wrong-list"></ul>
+              <h3>Kategori Performansı</h3>
+              <ul id="result-category-list"></ul>
+            </div>
+          </div>
+          <div class="footer-actions spread">
+            <button class="ghost" data-action="back-home">Ana Menü</button>
+            <button class="cta" data-action="restart-last-mode">Tekrar Oyna</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script id="embedded-questions-json" type="application/json"></script>
+    <script src="app.js?v=20260307" defer></script>
+  </body>
+</html>

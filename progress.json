@@ -1,0 +1,73 @@
+{
+  "total_games": 3,
+  "total_correct": 16,
+  "total_wrong": 21,
+  "modes": {
+    "classic": {
+      "played": 0,
+      "score_total": 0,
+      "best_score": 0
+    },
+    "rapid": {
+      "played": 1,
+      "score_total": 0,
+      "best_score": 0
+    },
+    "flash": {
+      "played": 2,
+      "score_total": 59,
+      "best_score": 33
+    }
+  },
+  "category_stats": {
+    "Çok Partili Hayat ve Modernleşme": {
+      "correct": 2,
+      "wrong": 5
+    },
+    "Lozan ve Dış Politika": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "Osmanlı Dönüşüm ve Neden-Sonuç": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "Tanzimat, Islahat ve Meşrutiyet": {
+      "correct": 2,
+      "wrong": 6
+    },
+    "Mondros, İşgaller ve Kongreler": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "Osmanlı Kültür ve Kurumları": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "İnkılaplar": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "İlk Türk Devletleri": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "I. Dünya Savaşı": {
+      "correct": 2,
+      "wrong": 3
+    },
+    "Atatürk İlkeleri": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "Misak-ı Milli ve TBMM": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "Kurtuluş Savaşı Cepheleri": {
+      "correct": 1,
+      "wrong": 1
+    }
+  },
+  "last_played": "2026-03-07 13:00:07"
+}
