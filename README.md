@@ -1,10 +1,12 @@
 # Kim, Neyi, Neden Dedi?
 
-TYT/YKS Tarih öğrencileri için hazırlanmış, yorum-temelli quiz oyunu.
+`tyt-tarih-uygulamasi`, TYT (Temel Yeterlilik Testi) tarih hazırlığına yönelik hazırlanmış, yorum-temelli quiz oyunudur.
 
-Projede iki sürüm vardır:
-- **Masaüstü sürüm**: Python + Pygame
-- **Web sürüm**: HTML + CSS + JavaScript (tarayıcıdan oynanabilir)
+Projede iki istemci vardır:
+- **Web istemcisi**: `index.html`, `app.js`, `styles.css`, `mobile.html`, `mobile.css`
+- **Masaüstü istemcisi**: `main.py`, `ui.py`, `game_state.py`, `scoring.py`
+
+Soru bankası iki istemci tarafından ortak kullanılır: `question_bank.py` ve `data/`.
 
 ## Özellikler
 
@@ -39,26 +41,42 @@ Projede iki sürüm vardır:
 
 ```text
 .
-├── main.py
-├── settings.py
-├── game_state.py
-├── scoring.py
-├── ui.py
-├── question_bank.py
-├── data/
-│   └── questions.json
-├── assets/
-│   └── icon.png
 ├── index.html
 ├── mobile.html
 ├── app.js
 ├── styles.css
 ├── mobile.css
+├── main.py
+├── ui.py
+├── game_state.py
+├── scoring.py
+├── settings.py
+├── question_bank.py
+├── data/
+│   └── questions.json
+├── assets/
+│   └── icon.png
 ├── progress.json
 └── README.md
 ```
 
+- **Web istemcisi**: `index.html`, `app.js`, `styles.css`, `mobile.html`, `mobile.css`
+- **Masaüstü istemcisi**: `main.py`, `ui.py`, `game_state.py`, `scoring.py`
+- **Ortak soru bankası**: `question_bank.py`, `data/questions.json`
+
 ## Kurulum
+
+### Web istemcisi
+
+Ek paket kurulumu gerekmez. Yerel sunucu için Python yeterlidir:
+
+```bash
+python3 -m http.server 8000
+```
+
+### Masaüstü istemcisi
+
+Masaüstü sürüm için Pygame kurulmalıdır:
 
 ```bash
 python3 -m pip install pygame
@@ -66,18 +84,11 @@ python3 -m pip install pygame
 
 ## Çalıştırma
 
-### 1) Masaüstü sürüm (Pygame)
-
-```bash
-python3 main.py
-```
-
-### 2) Web sürüm (tarayıcı)
+### 1) Web istemcisi (tarayıcı)
 
 Tarayıcıdan doğrudan `index.html` açmak yerine bir yerel sunucu ile çalıştır:
 
 ```bash
-cd /Users/talatkarasakal/Documents/tyt-tarih
 python3 -m http.server 8000
 ```
 
@@ -87,7 +98,7 @@ Sonra tarayıcıda aç:
 http://localhost:8000
 ```
 
-### 3) Mobil web sürüm (telefon)
+### 2) Mobil web istemcisi (telefon)
 
 Aynı sunucu açıkken telefondan aç:
 
@@ -95,6 +106,12 @@ Aynı sunucu açıkken telefondan aç:
   - `http://BILGISAYAR_IP:8000/mobile.html`
 - Aynı cihazda test için:
   - `http://localhost:8000/mobile.html`
+
+### 3) Masaüstü istemcisi (Pygame)
+
+```bash
+python3 main.py
+```
 
 ## Doğrulama
 
